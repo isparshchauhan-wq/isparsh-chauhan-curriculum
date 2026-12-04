@@ -1,0 +1,5 @@
+line,day,product,city,status,units
+L1,Day 1,Apples,Pune,Completed,2
+L2,Day 1,Rice,Pune,Completed,1
+L3,Day 2,Apples,Delhi,Completed,3
+L4,Day 2,Rice,Delhi,Cancelled,1

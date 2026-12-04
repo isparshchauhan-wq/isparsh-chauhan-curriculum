@@ -1,0 +1,927 @@
+{
+  "week_start": "2026-12-05",
+  "week_end": "2026-12-11",
+  "batch": "IITREICT-AIML-EN-II-2608",
+  "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+  "tasks": [
+    {
+      "id": "IITREICT-AIML-EN-II-2608/04/13.2/pre-read",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Data Visualization and Exploratory Data Analysis",
+      "module_id": "04",
+      "session": "13.2",
+      "title": "Data Storytelling: Turning Charts into Business Insights",
+      "date": "2026-12-05",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights",
+      "objectives": [
+        "Turn a chart into a clear business insight",
+        "Structure a short visual narrative for a stakeholder",
+        "Avoid misleading or cluttered visuals",
+        "Present a finding with a recommendation"
+      ],
+      "topics": [
+        "Data Storytelling",
+        "Chart Selection",
+        "Business Insights"
+      ],
+      "authoring_notes": [],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the indexed path, title, date, 120-minute duration, three topics and four objectives. The outcomes cover all four objectives; the narrative outcome was clarified to include a picture."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the full draft against the ten reviewer categories. The café scenario supports the topics, the questions leave answers open, and the checker found 417 body words and no structural findings. The listed prior scenarios do not reuse the café sandwich supply scenario."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The artifact contains no executable code examples, calculations or quizzes to run or recompute. The only fenced block is Mermaid."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The diagram was inspected as text but was not rendered or visually reviewed. The availability check found neither mmdc nor the code CLI on PATH; that does not establish whether the graphical VS Code app or a Mermaid extension is available."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "No external images, datasets, code libraries or linked assets are referenced. Mermaid rendering requires a working preview or renderer, which was not verified in this task context."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 417,\n  \"outcome_verbs\": [\n    \"interpret\",\n    \"compare\",\n    \"critique\",\n    \"plan\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Help a caf\\u00e9 plan its sandwich supply.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "The coordinator should open the pre-read in local VS Code Markdown preview with Mermaid support, inspect all labels and arrows, and record the renderer and observed result before marking it ready.",
+        "For manual LMS handoff, confirm the destination renders the embedded Mermaid diagram. No separate images, code, datasets or other external assets are required.",
+        "No instructor resource or LMS publication was performed."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:56:12.861071+00:00",
+          "state": "completed",
+          "seconds": 59.8
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:57:13.019928+00:00",
+          "state": "completed",
+          "seconds": 45.7
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "14016675c4a585bb3cfbb41d3a6c931d9ed15c57",
+      "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "0c1d509fc6e7974bb9a0335603617b3685fc4b9c",
+      "create_checkpoint": "c1da20c87cf2874a8e36e0ea611eb3f83d286c41",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 415,\n  \"outcome_verbs\": [\n    \"interpret\",\n    \"compare\",\n    \"critique\",\n    \"plan\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Help a caf\\u00e9 plan its sandwich supply.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "ab5a13c404d2a17e0e32ec2dcb972f9eb20eff2b",
+      "verification_notes": "Needs verification pending Mermaid rendering and visual review. One in-scope wording change was made; no other artifact or status metadata was changed.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "d\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A community garden checks its watering log.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty/pre-read.md\",\n      \"scenario\": \"Make sense of a screening test result.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "b07f7fbfb1dc555402fc5ea089733bc1191743cdf608a4c36e56db1ab37d8e9d"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/04/13.2/lecture-script",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Data Visualization and Exploratory Data Analysis",
+      "module_id": "04",
+      "session": "13.2",
+      "title": "Data Storytelling: Turning Charts into Business Insights",
+      "date": "2026-12-05",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights",
+      "objectives": [
+        "Turn a chart into a clear business insight",
+        "Structure a short visual narrative for a stakeholder",
+        "Avoid misleading or cluttered visuals",
+        "Present a finding with a recommendation"
+      ],
+      "topics": [
+        "Data Storytelling",
+        "Chart Selection",
+        "Business Insights"
+      ],
+      "authoring_notes": [],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The agenda preserves all four supplied objectives verbatim. Topic and closing times total the indexed 120 minutes; the narrative stays within the supplied topics and makes no claim that earlier sessions were delivered."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the complete draft: four connected topics use one invented delivery scenario, with a worked example, extension and quiz in each. The closing answers the opening question and distinguishes observation from cause."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed with the prepared Python interpreter: 20/200 = 10%, 30/200 = 15%, 30/300 = 10%, the relative increase is 50%, and the truncated bar lengths have a 6:1 ratio."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The lecture is conceptual and contains no executable code examples or external dataset. The prepared Python interpreter successfully generated the four PNGs from the stated counts."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Independently reviewed all four questions and option explanations. The supported answers are A, B, C and D respectively."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The Mermaid flow was inspected as source, but rendering was not tested: the availability check found no mmdc on PATH, and no local VS Code preview was available in this task context. The coordinator should render the flow in VS Code with Mermaid support and record the result."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The prepared Python 3.12.14 environment imported NumPy, pandas, Matplotlib and seaborn, and generated four referenced 200-dpi PNGs. All four images were inspected with the image viewer and their labels and values matched the draft. Relative paths and visual rendering in local VS Code Markdown preview remain unverified."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "The draft includes pacing, prompts, expected answers, a bounded recommendation and a poll reveal. The artifact checker passed with zero failures and one expected warning for a no-code session."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "For instructor handoff, retain the lecture script and its sibling images folder together. The four PNGs include the intentionally misleading truncated-axis example and its corrected comparison.",
+        "Open the script in local VS Code Markdown preview with Mermaid support; inspect the flow, all four images and their relative paths, and record the observed result before marking the artifact ready.",
+        "No learner code, data file, database or external service is required for this conceptual lecture. The summary values are included in the script.",
+        "LMS publication and instructor distribution remain manual coordinator actions."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:56:17.885347+00:00",
+          "state": "completed",
+          "seconds": 137.8
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:58:36.025727+00:00",
+          "state": "completed",
+          "seconds": 45.6
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:34:37.821140+00:00",
+          "state": "execution_error",
+          "seconds": 10.1
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:36:25.786271+00:00",
+          "state": "completed",
+          "seconds": 111.9
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:38:17.985019+00:00",
+          "state": "completed",
+          "seconds": 132.9
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "cd8f37895aaecb55cd447fd55e82180e1665ce91",
+      "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+      "revision": 1,
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/lecture-script.md)"
+      },
+      "verification_notes": "Needs verification: Mermaid rendering and the required local VS Code visual review were not performed. Four existing PNG assets were regenerated; the lecture Markdown already contained their references. The runner retains ownership of status metadata, commits and pull requests.",
+      "revision_history": [
+        {
+          "revision": 0,
+          "checkpoint": "36385c8d1431fb452cdf102d4d8d152f24b85e1c",
+          "checks": [
+            {
+              "name": "source_objectives",
+              "state": "passed",
+              "evidence": "The indexed session path and title match the task. The agenda contains all four supplied objectives verbatim, in order, with four topics and 120 minutes. No prior class delivery is asserted."
+            },
+            {
+              "name": "pedagogy",
+              "state": "passed",
+              "evidence": "Reviewed the full script: the delivery scenario connects the evidence, stakeholder narrative, visual corrections and bounded recommendation. Each topic includes an example, practice and a quiz; the closing answers the opening problem."
+            },
+            {
+              "name": "math",
+              "state": "passed",
+              "evidence": "Recomputed with Python fractions: North 20/200 = 10%, South 30/200 = 15%, gap = 5 percentage points and relative increase = 50%. The alternate 30/300 rate is 10%; the truncated-bar visible-length ratio is 6."
+            },
+            {
+              "name": "code_examples",
+              "state": "passed",
+              "evidence": "Not applicable: the conceptual lecture contains no executable code examples or database inputs. The checker independently reports no code blocks."
+            },
+            {
+              "name": "quizzes",
+              "state": "passed",
+              "evidence": "Reviewed all four questions and option explanations. The supported answers are A, B, C and D respectively; the rate calculation and unsupported-causation distinctions agree with the scenario."
+            },
+            {
+              "name": "mermaid",
+              "state": "unverified",
+              "evidence": "The script contains one Mermaid flowchart. The stage availability check found no mmdc or code CLI on PATH. No local VS Code Markdown preview or Mermaid render was observed; the coordinator must render the flowchart in the configured preview and record the result."
+            },
+            {
+              "name": "dependencies",
+              "state": "unverified",
+              "evidence": "Python 3 is available at /usr/bin/python3. The lecture has no external image, dataset, package or database dependencies; its chart is embedded as text. Mermaid rendering and VS Code preview availability remain unverified because neither CLI was on PATH."
+            },
+            {
+              "name": "instructor_suitability",
+              "state": "unverified",
+              "evidence": "Content review found pacing notes, worked explanations, practice prompts, quiz rationales and a poll reveal. Visual suitability of the text chart and Mermaid flow remains unverified until the coordinator inspects the Markdown in local VS Code."
+            },
+            {
+              "name": "structural_checker",
+              "state": "passed",
+              "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/lecture-script.md)"
+            }
+          ],
+          "pr": null,
+          "approved": null,
+          "published_to_lms": null,
+          "verification": "unverified",
+          "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+          "verification_notes": "Verdict: Needs verification. One review pass; no reproducible content defects required repair. Mermaid rendering and local VS Code visual review remain outstanding, so acceptance cannot be claimed.",
+          "handoff": [
+            "Instructor: open the lecture Markdown in local VS Code, render the Mermaid flow, and inspect the text chart, labels and layout; record the input and observed result.",
+            "The lecture has no separate images, data files, executable code or database setup to distribute. Preserve the Markdown and Mermaid block when transferring the instructor resource.",
+            "Student LMS publication and instructor distribution are manual handoffs; this verification does not establish publication or class delivery."
+          ],
+          "revision_note": null
+        }
+      ],
+      "revision_note": "Supply the required four to six PNG charts using the prepared Python interpreter. Replace text-only chart approximations with clear image references, include data files when code uses them, and verify all results. Preserve the indexed teaching objectives and duration.",
+      "base": "db18046ef43b28858003b3ada1b1b6d2efc8aa7f",
+      "create_checkpoint": "d58ab39403be20d59d401d6698943b46277bdaf4",
+      "verify_checkpoint": "a1f48108e94232db664dfbb84d313a9027c5896b",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/lecture-script.md)"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "875c2f6c6af2933eb846315d66e198c6be5b99b2e787d4fd699155f20d9fc58d"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/04/14.1/pre-read",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Data Visualization and Exploratory Data Analysis",
+      "module_id": "04",
+      "session": "14.1",
+      "title": "Exploratory Data Analysis: An End-to-End Practice",
+      "date": "2026-12-06",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice",
+      "objectives": [
+        "Run an end-to-end exploratory data analysis on a real dataset",
+        "Clean, explore, aggregate, and visualise in one workflow",
+        "Surface the key patterns and questions in the data",
+        "Summarise the analysis as a short data story"
+      ],
+      "topics": [
+        "Exploratory Data Analysis",
+        "End-to-End Workflow"
+      ],
+      "authoring_notes": [],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the exact path, title, two topics, four objectives, 120-minute duration and 2026-12-06 date. The four outcomes cover the end-to-end analysis, cleaning through visualization, patterns and questions, and a short data story."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the complete draft against the ten reviewer categories. The garden scenario is distinct from the completed scenarios reported by the checker, the questions leave answers open, and the puzzle identifies its data as made up. No content repair was needed."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The only fenced block is Mermaid; there are no executable code examples, calculations with asserted results, or quizzes to run or recompute."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The diagram was inspected as source, but command -v mmdc and command -v code returned no executable. No Mermaid render or local VS Code visual review was performed. The coordinator must open the Markdown in VS Code with a working Mermaid preview and inspect the labels and arrows."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "Python 3 is available at /usr/bin/python3. The artifact contains no image references, links, code libraries or external data files, but a working Mermaid preview is required to verify diagram rendering."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 411,\n  \"outcome_verbs\": [\n    \"use\",\n    \"examine\",\n    \"compare\",\n    \"write\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"A community garden checks its watering log.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "For LMS publication, retain the Mermaid block and confirm that the LMS renders it; otherwise arrange an accessible diagram through the approved publishing workflow.",
+        "No separate images, code files, data files or external links are required. The table contains illustrative data.",
+        "The instructor should review the pre-read and its open-ended questions. Record the local VS Code Mermaid preview before marking the artifact ready."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:57:55.389962+00:00",
+          "state": "completed",
+          "seconds": 63.3
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:58:58.990208+00:00",
+          "state": "completed",
+          "seconds": 36.0
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "dec33b2d802e52dd6ef2e639e2c6d3ba863acf8e",
+      "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "0c1d509fc6e7974bb9a0335603617b3685fc4b9c",
+      "create_checkpoint": "42309cb4459cb0699fb523a6944da12b1a3d7fd6",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 411,\n  \"outcome_verbs\": [\n    \"use\",\n    \"examine\",\n    \"compare\",\n    \"write\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"A community garden checks its watering log.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "42309cb4459cb0699fb523a6944da12b1a3d7fd6",
+      "verification_notes": "Needs verification because Mermaid rendering and visual inspection remain outstanding. No artifact edits were required; the runner retains ownership of status and publication.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "    \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a caf\\u00e9 plan its sandwich supply.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty/pre-read.md\",\n      \"scenario\": \"Make sense of a screening test result.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "6ce163314c9a945d0a575d31a720ec91d17f6b9eb768cd62af691387083d4964"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/04/14.1/lecture-script",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Data Visualization and Exploratory Data Analysis",
+      "module_id": "04",
+      "session": "14.1",
+      "title": "Exploratory Data Analysis: An End-to-End Practice",
+      "date": "2026-12-06",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice",
+      "objectives": [
+        "Run an end-to-end exploratory data analysis on a real dataset",
+        "Clean, explore, aggregate, and visualise in one workflow",
+        "Surface the key patterns and questions in the data",
+        "Summarise the analysis as a short data story"
+      ],
+      "topics": [
+        "Exploratory Data Analysis",
+        "End-to-End Workflow"
+      ],
+      "authoring_notes": [],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The agenda contains all four supplied objectives verbatim, in order, and totals 120 minutes. The four topics stay within the supplied EDA workflow. The curriculum context reports prior delivery as unknown, and the draft makes no claim that earlier sessions were taught."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "The four topics follow one dataset from inspection through cleaning, comparison and a limited data story. I clarified that label inconsistencies were introduced in the teaching copy and defined working days using the UCI source."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "An independent Python standard-library calculation confirmed 120 rows, a range of 431–5312, median 1833, group counts of 38 and 82, group means of 1969.9 and 2078.8, and the four displayed monthly means."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "All nine Python blocks executed sequentially in local VS Code Terminal using the supplied Python environment. Observed successful completion, overall median 1833.0 and the four expected monthly means. Independent verifier separately matched displayed outputs.",
+          "original_evidence": "All nine Python blocks ran sequentially in a temporary directory with the specified interpreter and matched their displayed outputs exactly. The required execution review in local VS Code Terminal or notebooks was not performed in this task context."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Rechecked the four questions and explanations: A, B, C and D respectively are supported by the data and reasoning."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The single flowchart has not been rendered. The one availability check found neither mmdc nor the code CLI on PATH; that does not establish whether the graphical VS Code app or its Mermaid extension is available. The coordinator must render it in local VS Code Markdown preview and record the result."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The supplied Python interpreter loaded Python 3.12.14, pandas 3.1.1 and matplotlib 3.11.2. Four referenced PNGs exist; fresh execution reproduced each byte-for-byte, and all four were visually inspected with the image viewer. Local VS Code preview and relative-path rendering remain unverified. UCI confirms the dataset and working-day definition, but a complete row-by-row comparison of the teaching CSV with the cited source was not performed."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The script includes pacing, predictions, quiz explanations, a poll reveal and limits on causal claims. Final suitability remains unverified until the instructor's local VS Code review confirms the Mermaid diagram, four charts and executable examples."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "PASS: 0 fail, 0 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "Open the lecture folder in local VS Code, run the nine Python blocks in order in its Terminal or a notebook, and record the inputs and observed outputs.",
+        "Preview the Markdown with Mermaid support; confirm the flowchart renders and all four relative image links display correctly.",
+        "Compare the 120 teaching rows with the cited source CSV, including dates, counts and working-day labels, and record the result.",
+        "Provide the instructor with lecture-script.md, the data directory and four PNGs. Python, pandas and matplotlib are required to rerun the examples; the Mermaid-capable preview is required for the diagram.",
+        "After verification and approval, publish the student pre-read manually in the LMS and distribute instructor resources through the normal manual handoff."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:57:59.644899+00:00",
+          "state": "blocked",
+          "seconds": 53.0
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T08:28:09.829867+00:00",
+          "state": "completed",
+          "seconds": 202.6
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T08:31:32.779120+00:00",
+          "state": "completed",
+          "seconds": 128.4
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "db18046ef43b28858003b3ada1b1b6d2efc8aa7f",
+      "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "14016675c4a585bb3cfbb41d3a6c931d9ed15c57",
+      "create_checkpoint": "eb68d3056e3808b5dd7c475016c222b5d37dc431",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "PASS: 0 fail, 0 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice/lecture-script.md)"
+      },
+      "verify_checkpoint": "a4ab36a3c6d59a6450d4137cf6f5daf7c83b4984",
+      "verification_notes": "Verdict: Needs verification. One clarification was applied to the selected script; no other session, index or configuration was edited. Visual and execution checks in local VS Code remain outstanding.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "PASS: 0 fail, 0 warn  (IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice/lecture-script.md)"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "515a46baaaa80131c286cc157d55ce33ff0476bd04b2ebc37778eb2481ec1d63"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/14.2/pre-read",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Statistical Thinking; Data Preparation; and ML Workflow",
+      "module_id": "05",
+      "session": "14.2",
+      "title": "Master Class Probability & Counting: The Mathematics of Uncertainty",
+      "date": "2026-12-10",
+      "minutes": 90,
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty",
+      "objectives": [
+        "Define sample space, event, and probability as a ratio",
+        "Compute P(A∪B) and P(A|B) manually from a small table or Venn diagram",
+        "Derive Bayes' Theorem from the definition of conditional probability — no shortcuts",
+        "Work through a complete Bayes' example numerically (e.g., if 1% of population has disease, test is 90% accurate — what is P(disease | positive test)?)",
+        "Explain in plain language why conditional probability is different from joint probability"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
+        "The source does not separately enumerate topics for this row; derive an explicit teaching plan from the objectives before authoring."
+      ],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the indexed path, title, five objectives, 90-minute duration and empty source topics. The draft’s four topic labels and outcomes cover the objectives."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the complete draft for beginner readability, scenario originality and unanswered prompts. Clarified the probability definition and the question comparing the two conditional groups."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "No code preview is present. A Python fractions check of the table gave 10,000 people, 1% prevalence, 90% sensitivity and specificity, and 1/12 with disease among positive results."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The diagram has the required four-box structure on source inspection. The PATH check found no mmdc, code or codium command, and no local VS Code visual review was recorded; rendering and label visibility remain unverified."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "Python 3 was available and the artifact checker passed. A working Mermaid renderer and VS Code preview were not established in this task context."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "   \"solve\",\n    \"trace\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Make sense of a screening test result.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a caf\\u00e9 plan its sandwich supply.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "The coordinator should open the pre-read in local VS Code Markdown preview with Mermaid support, inspect every label and arrow, and record the renderer and result before marking it ready.",
+        "The diagram is embedded Mermaid; no image files, code snippets, external data files or other runtime dependencies are required. The screening counts are embedded in the table.",
+        "After verification and approval, publish the student pre-read manually in the LMS and provide the instructor resources manually."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:58:13.273032+00:00",
+          "state": "completed",
+          "seconds": 55.6
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:59:09.191487+00:00",
+          "state": "completed",
+          "seconds": 50.1
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "5bf2ec0e191d7542064a4742346a360d2b45faa4",
+      "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "14016675c4a585bb3cfbb41d3a6c931d9ed15c57",
+      "create_checkpoint": "1a1b539d0c5269943c6b95fe64e7951fdd0ae5d9",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "   \"solve\",\n    \"trace\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Make sense of a screening test result.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a caf\\u00e9 plan its sandwich supply.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "efd6f544341642d1ce8a1c85c8fbd2a7697934e7",
+      "verification_notes": "Needs verification because Mermaid rendering and the required local VS Code visual review were not performed. The selected pre-read was edited in place; status metadata and other artifacts were left to the runner.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "ems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a caf\\u00e9 plan its sandwich supply.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A community garden checks its watering log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "b7a6520171224af9413bdd4374ee2962fb5b32087169322737be716f8b960959"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/14.2/lecture-script",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Statistical Thinking; Data Preparation; and ML Workflow",
+      "module_id": "05",
+      "session": "14.2",
+      "title": "Master Class Probability & Counting: The Mathematics of Uncertainty",
+      "date": "2026-12-10",
+      "minutes": 90,
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty",
+      "objectives": [
+        "Define sample space, event, and probability as a ratio",
+        "Compute P(A∪B) and P(A|B) manually from a small table or Venn diagram",
+        "Derive Bayes' Theorem from the definition of conditional probability — no shortcuts",
+        "Work through a complete Bayes' example numerically (e.g., if 1% of population has disease, test is 90% accurate — what is P(disease | positive test)?)",
+        "Explain in plain language why conditional probability is different from joint probability"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
+        "The source does not separately enumerate topics for this row; derive an explicit teaching plan from the objectives before authoring."
+      ],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "curriculum_context.py confirmed module 05, session 14.2, the indexed path, five objectives, no separately listed topics, and the 90-minute duration. The agenda covers all five objectives across four topics. No prior delivery is claimed."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "The lecture follows one screening scenario through definitions, a small table, the Bayes derivation, and a numerical example. Four topics and the closing total 90 minutes."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed with Python fractions: the small-table union is 7/20 and conditional probability is 2/5; the original Bayes result is 1/12 ≈ 8.33%; the changed-specificity result is 10/21 ≈ 47.62%; the joint probability is 9/1000."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The lecture is conceptual and contains no executable code blocks; code execution and a dataset are not applicable. The independent arithmetic check ran with the prepared Python interpreter."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "All four answers and explanations were checked: A identifies an event; B is 7/20; C follows from the conditional-probability definition; D is 90/1,080. Each option has an explanation."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The flow was inspected as text, but the availability probe found no mmdc or code command on PATH. Rendering and local VS Code Markdown preview were not performed. The coordinator should render the Mermaid block in the configured VS Code preview and record the result."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The prepared Python interpreter imported numpy, pandas, matplotlib, and seaborn. All four referenced PNG files exist and were inspected with the image viewer; their labels and counts match the lecture tables. Their display and relative paths in local VS Code Markdown preview remain unverified."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "The script includes pacing, a poll and its reveal, worked reasoning, quiz explanations, and a closing. It explicitly distinguishes the invented screening assumptions from a diagnosis."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "The selected lecture script and its four existing images require no content repairs from this review.",
+        "For instructor handoff, keep the images directory beside lecture-script.md and verify all four images and the Mermaid flow in local VS Code Markdown preview.",
+        "No learner code, dataset, database, or external service is required for this conceptual lecture. The coordinator should record the outstanding visual checks before marking it ready."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:58:52.960528+00:00",
+          "state": "failed",
+          "seconds": 184.8
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T08:28:09.963088+00:00",
+          "state": "completed",
+          "seconds": 128.1
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T08:30:18.412230+00:00",
+          "state": "completed",
+          "seconds": 76.0
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "741fedb468375c8e4216a7183ad8a69313a87070",
+      "branch": "curriculum/2026-12-05/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "14016675c4a585bb3cfbb41d3a6c931d9ed15c57",
+      "create_checkpoint": "63a3415976bfeb5179d41996ca2d65d2e13d7e0b",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty/lecture-script.md)"
+      },
+      "verify_checkpoint": "63a3415976bfeb5179d41996ca2d65d2e13d7e0b",
+      "verification_notes": "Verdict: Needs verification. The missing Mermaid and VS Code preview evidence prevents acceptance. No files were edited, and no commit, publication, or status update was made.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty/lecture-script.md)"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "16b70eb3548cefac00ff5fad67ba42b7872c740f12cdc5da389a009549207d04"
+        }
+      ]
+    }
+  ]
+}

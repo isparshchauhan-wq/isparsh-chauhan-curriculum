@@ -850,7 +850,7 @@
           "source_session": "13.2",
           "title": "Data Storytelling: Turning Charts into Business Insights",
           "path": "IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.2-data-storytelling-turning-charts-into-business-insights",
-          "status": "partial",
+          "status": "ready",
           "source_title": "Data Storytelling: Turning Charts into Business Insights",
           "learning_objectives": [
             "Turn a chart into a clear business insight",
@@ -873,14 +873,14 @@
           },
           "delivery_status": "unknown",
           "pre_read_status": "ready",
-          "lecture_script_status": "needs_verification",
+          "lecture_script_status": "ready",
           "authoring_notes": []
         },
         {
           "source_session": "14.1",
           "title": "Exploratory Data Analysis: An End-to-End Practice",
           "path": "IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-14.1-exploratory-data-analysis-an-end-to-end-practice",
-          "status": "partial",
+          "status": "ready",
           "source_title": "Exploratory Data Analysis: An End-to-End Practice",
           "learning_objectives": [
             "Run an end-to-end exploratory data analysis on a real dataset",
@@ -902,7 +902,7 @@
           },
           "delivery_status": "unknown",
           "pre_read_status": "ready",
-          "lecture_script_status": "needs_verification",
+          "lecture_script_status": "ready",
           "authoring_notes": []
         }
       ]
@@ -917,7 +917,7 @@
           "source_session": "14.2",
           "title": "Master Class Probability & Counting: The Mathematics of Uncertainty",
           "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.2-master-class-probability-and-counting-the-mathematics-of-uncertainty",
-          "status": "partial",
+          "status": "ready",
           "source_title": "Master Class Probability & Counting :The Mathematics of Uncertainty",
           "learning_objectives": [
             "Define sample space, event, and probability as a ratio",
@@ -937,7 +937,7 @@
           },
           "delivery_status": "unknown",
           "pre_read_status": "ready",
-          "lecture_script_status": "needs_verification",
+          "lecture_script_status": "ready",
           "authoring_notes": [
             "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
             "The source does not separately enumerate topics for this row; derive an explicit teaching plan from the objectives before authoring."

@@ -67,12 +67,9 @@ flowchart LR
 
 ### <font color='green'>Example: Compare late-delivery rates</font>
 
-A delivery is late when it arrives after its promised window. The reporting period is one invented month, and each delivery belongs to one region. The following text chart uses one square for two percentage points; both bars start at zero.
+A delivery is late when it arrives after its promised window. The reporting period is one invented month, and each delivery belongs to one region. The following chart compares the regional rates; both bars start at zero.
 
-| Region | Late / total deliveries | Late rate | Chart: 0% to 20% |
-|:--|--:|--:|:--|
-| North | 20 / 200 | 10% | ■■■■■ |
-| South | 30 / 200 | 15% | ■■■■■■■▌ |
+<p align="center"><img src="images/01_regional_rates.png" alt="Zero-based bars: North 10 percent, 20 of 200 deliveries; South 15 percent, 30 of 200." width="900"></p>
 
 > <font color='purple'>**What is the difference, and why might it matter?**</font>
 
@@ -90,7 +87,9 @@ Suppose another month had 30 late South deliveries out of 300. Its rate would be
 
 #### <font color='#c2410c'>Logic Explanation</font>
 
-The denominator puts the count in context. Show both count and rate when the manager needs to understand affected deliveries as well as the share affected.
+The denominator puts the count in context. The chart below shows the original month’s counts, not the hypothetical 300-delivery month. Show both count and rate when the manager needs to understand affected deliveries as well as the share affected.
+
+<p align="center"><img src="images/02_late_counts.png" alt="Late delivery counts in the original month: North 20 of 200 and South 30 of 200." width="900"></p>
 
 > <font color='green'>**Result**</font> A count alone does not show the share of deliveries affected.
 
@@ -181,7 +180,11 @@ A dispatch lead asks which delivery windows contribute to the South rate. The ex
 
 A draft chart starts its bar axis at 9%, uses a different bright colour for each bar, and omits the denominator. Its bars appear to run from 9% to 10% and from 9% to 15%: the visible lengths are 1 and 6 percentage points. That makes the South bar appear six times as long, even though the actual rates are 15% and 10%, a ratio of $1.5$.
 
-Replace it with the zero-based text chart in Topic 1, label the metric, period, rates and counts, and use a neutral colour with one restrained highlight for South. Keep the same scale for both regions. State the percentage-point gap in the title; remove unnecessary decoration and redundant labels. Do not remove a caveat merely to make the slide shorter.
+<p align="center"><img src="images/03_truncated_warning.png" alt="Misleading example: a bar axis beginning at 9 percent exaggerates the difference between North at 10 percent and South at 15 percent." width="900"></p>
+
+Replace it with the zero-based chart below, label the metric, period, rates and counts, and use a neutral colour with one restrained highlight for South.
+
+<p align="center"><img src="images/04_repaired_comparison.png" alt="Repaired zero-based comparison: North 10 percent, 20 of 200; South 15 percent, 30 of 200." width="900"></p> Keep the same scale for both regions. State the percentage-point gap in the title; remove unnecessary decoration and redundant labels. Do not remove a caveat merely to make the slide shorter.
 
 #### <font color='#c2410c'>Logic Explanation</font>
 

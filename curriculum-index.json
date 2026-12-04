@@ -877,7 +877,7 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "needs_verification",
+              "pre_read_status": "ready",
               "lecture_script_status": "needs_verification",
               "authoring_notes": []
             },
@@ -906,8 +906,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "needs_verification",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "needs_verification",
               "authoring_notes": []
             }
           ]
@@ -941,8 +941,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "needs_verification",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "needs_verification",
               "authoring_notes": [
                 "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
                 "The source does not separately enumerate topics for this row; derive an explicit teaching plan from the objectives before authoring."

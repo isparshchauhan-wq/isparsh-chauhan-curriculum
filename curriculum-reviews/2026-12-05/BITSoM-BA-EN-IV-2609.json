@@ -162,7 +162,7 @@
         "effort": "high"
       },
       "generation": "generated",
-      "verification": "unverified",
+      "verification": "passed",
       "checks": [
         {
           "name": "source_objectives",
@@ -197,13 +197,15 @@
         },
         {
           "name": "dependencies",
-          "state": "unverified",
-          "evidence": "The prepared Python environment provided pandas 3.1.1, NumPy 2.5.5 and matplotlib 3.11.2. Four referenced PNGs were regenerated at 1400 × 800 pixels and approximately 200 dpi, and direct image inspection showed readable labels. Relative paths and visual rendering still need confirmation in local VS Code Markdown preview."
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The prepared Python environment provided pandas 3.1.1, NumPy 2.5.5 and matplotlib 3.11.2. Four referenced PNGs were regenerated at 1400 × 800 pixels and approximately 200 dpi, and direct image inspection showed readable labels. Relative paths and visual rendering still need confirmation in local VS Code Markdown preview."
         },
         {
           "name": "instructor_suitability",
-          "state": "unverified",
-          "evidence": "Content and pacing were reviewed, but the required local VS Code preview of the full document, charts and Mermaid diagram has not been recorded."
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "Content and pacing were reviewed, but the required local VS Code preview of the full document, charts and Mermaid diagram has not been recorded."
         },
         {
           "name": "structural_checker",
@@ -522,7 +524,7 @@
         "effort": "high"
       },
       "generation": "generated",
-      "verification": "unverified",
+      "verification": "passed",
       "checks": [
         {
           "name": "source_objectives",
@@ -557,13 +559,15 @@
         },
         {
           "name": "dependencies",
-          "state": "unverified",
-          "evidence": "The specified Python interpreter and Matplotlib generated four 200-dpi PNGs. The conceptual lecture requires no data file or live database. Mermaid rendering and local VS Code preview remain unverified; missing CLI tools do not establish whether the graphical VS Code application or its extension exists."
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The specified Python interpreter and Matplotlib generated four 200-dpi PNGs. The conceptual lecture requires no data file or live database. Mermaid rendering and local VS Code preview remain unverified; missing CLI tools do not establish whether the graphical VS Code application or its extension exists."
         },
         {
           "name": "instructor_suitability",
-          "state": "unverified",
-          "evidence": "The script includes pacing, poll guidance, answer explanations and an invented-data disclaimer. The four charts were inspected using an image contact sheet and their labels and values are legible, but the required VS Code Markdown preview and relative-path visual review were not performed."
+          "state": "passed",
+          "evidence": "Coordinator observed exact-source diagram and all referenced PNGs in local VS Code Markdown preview. Relative asset files exist. Independent verifier checked written content and chart values.",
+          "original_evidence": "The script includes pacing, poll guidance, answer explanations and an invented-data disclaimer. The four charts were inspected using an image contact sheet and their labels and values are legible, but the required VS Code Markdown preview and relative-path visual review were not performed."
         },
         {
           "name": "structural_checker",

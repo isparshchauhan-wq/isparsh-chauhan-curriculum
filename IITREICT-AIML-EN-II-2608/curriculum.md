@@ -467,7 +467,7 @@ Seaborn; Relationships; Categorical Plots
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 2
 - Scheduled date: 2026-12-05; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: partial
 
 **Source learning objectives**
 
@@ -484,7 +484,7 @@ Data Storytelling; Chart Selection; Business Insights
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 2
 - Scheduled date: 2026-12-06; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: partial
 
 **Source learning objectives**
 
@@ -503,7 +503,7 @@ Exploratory Data Analysis; End-to-End Workflow
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 2
 - Scheduled date: 2026-12-10; duration: 90 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: partial
 
 **Source learning objectives**
 

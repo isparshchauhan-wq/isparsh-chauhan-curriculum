@@ -33,7 +33,7 @@ A planner combines yesterday's orders with a newer product list and counts a can
 
 ## <font color='blue'>What We Will Use</font>
 
-We will reason with a small invented order example; no code or external dataset is needed.
+We will reason with four order lines invented for teaching. The source rows for the charts are in `data/order_lines.csv`; no software setup is needed for the discussion.
 
 | Topic | Tools | In one line |
 |:-:|:--|:--|
@@ -123,6 +123,8 @@ Define the grain as one row per order line, including its status as known at the
 | L3 | Day 2 | Apples | Delhi | Completed | 3 |
 | L4 | Day 2 | Rice | Delhi | Cancelled | 1 |
 
+<p align="center"><img src="images/01_line_units.png" alt="Units by line before filtering: L1 2, L2 1, L3 3, L4 1; L4 is cancelled." width="900"></p>
+
 For completed demand, include L1–L3, giving $2+1+3=6$ units. L4 is excluded by the agreed definition. The fact can carry date, product and city keys; separate dimension rows provide readable attributes. An order with two products has two lines, not one arbitrarily aggregated row.
 
 #### <font color='#c2410c'>Logic Explanation</font>
@@ -179,6 +181,8 @@ For this example, reject or quarantine a line with an unknown product key for in
 
 > <font color='green'>**Result**</font> The published view has three completed lines and six units, with the cancelled line accounted for separately.
 
+<p align="center"><img src="images/02_status_units.png" alt="Units by status: completed 6 and cancelled 1; only completed units enter the demand view." width="900"></p>
+
 ### <font color='green'>Extending it: OLAP views</font>
 
 > <font color='purple'>**What can the planner see by changing the level of analysis?**</font>
@@ -190,7 +194,11 @@ For this example, reject or quarantine a line with an unknown product key for in
 | Roll-up | Aggregate city totals to the overall total. | Pune $3$, Delhi $3$, total $6$. |
 | Drill-down | Move from total to city, then product. | Pune: apples $2$, rice $1$; Delhi: apples $3$. |
 
-These views summarize historical demand and can suggest where to investigate. They do not establish a cause or guarantee a forecast. Excluding cancelled orders is a business definition, not an automatic property of OLAP.
+<p align="center"><img src="images/03_city_units.png" alt="Completed units by city: Pune 3 and Delhi 3." width="900"></p>
+
+<p align="center"><img src="images/04_product_units.png" alt="Completed units by product: apples 5 and rice 1." width="900"></p>
+
+Across cities, apples account for $5$ completed units and rice for $1$. These views summarize historical demand and can suggest where to investigate. They do not establish a cause or guarantee a forecast. Excluding cancelled orders is a business definition, not an automatic property of OLAP.
 
 > <font color='green'>**Result**</font> The same filtered facts support consistent views at different levels.
 

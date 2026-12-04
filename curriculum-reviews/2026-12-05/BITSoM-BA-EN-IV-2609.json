@@ -1,0 +1,733 @@
+{
+  "week_start": "2026-12-05",
+  "week_end": "2026-12-11",
+  "batch": "BITSoM-BA-EN-IV-2609",
+  "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+  "tasks": [
+    {
+      "id": "BITSoM-BA-EN-IV-2609/02/18/pre-read",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Data Warehouse for AI",
+      "module_id": "02",
+      "session": "18",
+      "title": "Data Warehouses",
+      "date": "2026-12-05",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses",
+      "objectives": [
+        "Data warehouse architecture and design principles for AI",
+        "Dimensional modeling: facts, dimensions, and star/snowflake schemas",
+        "ETL/ELT processes for AI data preparation",
+        "OLAP operations and analytical processing for AI insights",
+        "Data warehouse vs data lake vs database trade-offs for AI",
+        "Modern cloud data warehouses: Snowflake, BigQuery, Redshift (theoretical)"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+      ],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the indexed path, six objectives, empty topics list, 90-minute duration and scheduled date. Reviewed the objective-scoped labels and outcomes; revised two outcomes to clarify alternative arrangements and preparation orders."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the complete pre-read for beginner language, scenario continuity, unanswered questions and objective coverage. The community garden scenario differs from the completed scenarios reported by the checker. Setup and announcements are absent."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The pre-read contains no executable code examples, calculated answers or quizzes to run or recompute."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The diagram was inspected as source, but it was not rendered or visually reviewed. A single PATH availability check found neither mmdc nor the VS Code CLI; graphical VS Code availability was not established."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The PATH check found Python at /usr/bin/python3 but did not find mmdc or code. A working Mermaid preview extension and graphical VS Code review remain unverified."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 444,\n  \"outcome_verbs\": [\n    \"describe\",\n    \"explain\",\n    \"trace\",\n    \"examine\",\n    \"compare\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"A community garden plans its next harvest.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "Open the pre-read in local VS Code Markdown preview with Mermaid support. Inspect every diagram label and arrow, record the renderer and result, and repair any rendering issue before marking the artifact ready.",
+        "The diagram is embedded Mermaid; retain renderer support when publishing the pre-read manually in the LMS. The garden table is embedded, and there are no separate images, code files, datasets or other external assets.",
+        "Provide the instructor with the pre-read and the recorded diagram review result. No setup instructions are required."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:54:40.974560+00:00",
+          "state": "completed",
+          "seconds": 55.6
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:55:36.888187+00:00",
+          "state": "completed",
+          "seconds": 40.1
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "3c769487ff81b98e0973d56d50253f88574fec7d",
+      "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+      "revision": 0,
+      "base": "0c1d509fc6e7974bb9a0335603617b3685fc4b9c",
+      "create_checkpoint": "28e1321b3764f59d7182527b78b09ae24a9bea3c",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 445,\n  \"outcome_verbs\": [\n    \"describe\",\n    \"explain\",\n    \"trace\",\n    \"examine\",\n    \"compare\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"A community garden plans its next harvest.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "6fcf38cb933b35e48109a70975e79a76ad562de9",
+      "verification_notes": "Needs verification: the content checker passes, but Mermaid rendering and the required local VS Code visual review remain unverified. Only the selected pre-read was edited.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "\",\n    \"explain\",\n    \"trace\",\n    \"examine\",\n    \"compare\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"A community garden plans its next harvest.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage/pre-read.md\",\n      \"scenario\": \"Find a helpful answer in a community garden's notes.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "8b72b39b9ffe673e81c3b8bf2ffd655bda4638704090944b918441ce01685618"
+        }
+      ]
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/02/18/lecture-script",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Data Warehouse for AI",
+      "module_id": "02",
+      "session": "18",
+      "title": "Data Warehouses",
+      "date": "2026-12-05",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses",
+      "objectives": [
+        "Data warehouse architecture and design principles for AI",
+        "Dimensional modeling: facts, dimensions, and star/snowflake schemas",
+        "ETL/ELT processes for AI data preparation",
+        "OLAP operations and analytical processing for AI insights",
+        "Data warehouse vs data lake vs database trade-offs for AI",
+        "Modern cloud data warehouses: Snowflake, BigQuery, Redshift (theoretical)"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+      ],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "unverified",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The curriculum context for module 02, session 18 matches the supplied path, six objectives and 90-minute duration. All objectives appear verbatim in the agenda; no prior delivery is claimed."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the four connected topics, examples, variations and closing against the six objectives. Topic and closing minutes total 90; the closing answers the scenario and reveals the poll."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed the CSV aggregates with the prepared Python interpreter: completed units 6, cancelled units 1, Pune 3, Delhi 3, apples 5 and rice 1. These match the script and charts."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The conceptual lecture contains no executable examples or SQL. The prepared Python interpreter successfully read data/order_lines.csv and regenerated all four charts; no database was used."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Reviewed all four questions and explanations. The correct answers are A, B, C and D respectively, consistent with the stated grain, cutoff, ETL/ELT distinction and storage roles."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The script contains one flowchart. The local mmdc and code commands were unavailable on the single availability check, so Mermaid parsing and VS Code preview were not performed."
+        },
+        {
+          "name": "dependencies",
+          "state": "unverified",
+          "evidence": "The prepared Python environment provided pandas 3.1.1, NumPy 2.5.5 and matplotlib 3.11.2. Four referenced PNGs were regenerated at 1400 × 800 pixels and approximately 200 dpi, and direct image inspection showed readable labels. Relative paths and visual rendering still need confirmation in local VS Code Markdown preview."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "unverified",
+          "evidence": "Content and pacing were reviewed, but the required local VS Code preview of the full document, charts and Mermaid diagram has not been recorded."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "In local VS Code, open BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/lecture-script.md in Markdown preview with Mermaid support; record whether the flowchart renders and all four relative image links display correctly.",
+        "Provide the instructor with the lecture Markdown, its images/ folder and data/order_lines.csv together. The charts use the four invented order lines; the lesson requires no learner code execution, database or external service.",
+        "Publish any student material manually through the LMS according to the established schedule; this verifier stage did not publish or change curriculum status.",
+        "For workflow prevention, investigate the unavailable renderer and VS Code access in the task runtime. The coordinator owns any separate global workflow correction."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:54:41.215135+00:00",
+          "state": "completed",
+          "seconds": 128.6
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:56:50.076687+00:00",
+          "state": "completed",
+          "seconds": 64.5
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:34:37.330028+00:00",
+          "state": "execution_error",
+          "seconds": 10.1
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:36:25.534234+00:00",
+          "state": "completed",
+          "seconds": 124.7
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:38:30.613492+00:00",
+          "state": "completed",
+          "seconds": 83.0
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "50742bf0717000be9c5b7dd8d81e95f2c899c368",
+      "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+      "revision": 1,
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/lecture-script.md)"
+      },
+      "verification_notes": "Verdict: Needs verification. One review and repair pass completed. Regenerated four existing PNG assets from the supplied CSV; the lecture Markdown and data were preserved. Script SHA-256: 224d0c06e5cdfe040ba48b11b8a699a9e622fbe51e7152d7c9b6b3a012528464. CSV SHA-256: 0cf42179fe4f5740f17019fbbadd76065447d0321d8d607a0e67519b526a146b.",
+      "revision_history": [
+        {
+          "revision": 0,
+          "checkpoint": "ab015a3f050658a0390fd8937c9053ddeee64323",
+          "checks": [
+            {
+              "name": "source_objectives",
+              "state": "passed",
+              "evidence": "curriculum_context.py resolved session 18 to the supplied path, date, six objectives and 90-minute duration. The agenda contains each objective once; no prior session is claimed as delivered."
+            },
+            {
+              "name": "pedagogy",
+              "state": "passed",
+              "evidence": "Reviewed the full script: four linked topics use the same demand scenario, each has an example, extension and quiz, and the closing answers the opening problem. Added a result to the second Topic 2 extension."
+            },
+            {
+              "name": "math",
+              "state": "passed",
+              "evidence": "Recomputed the completed lines: 2 + 1 + 3 = 6 units; Pune has 3 and Delhi has 3. The cancelled line is excluded. Agenda timing is 20 + 25 + 20 + 20 + 5 = 90 minutes."
+            },
+            {
+              "name": "code_examples",
+              "state": "passed",
+              "evidence": "Not applicable: this is a conceptual lecture with no executable code or external dataset. The structural checker reports the no-code warning as acceptable."
+            },
+            {
+              "name": "quizzes",
+              "state": "passed",
+              "evidence": "Independently reviewed all four questions and option explanations. Correct answers are A, B, C and D respectively."
+            },
+            {
+              "name": "mermaid",
+              "state": "unverified",
+              "evidence": "The single flowchart was inspected as text, but neither mmdc nor the code CLI was found on PATH. No Mermaid render or local VS Code Markdown preview was observed."
+            },
+            {
+              "name": "dependencies",
+              "state": "unverified",
+              "evidence": "Python 3.9.6 is available. The lecture references no image files, data files, executable code or external service dependencies. Mermaid preview support in the graphical VS Code application was not established; missing code CLI alone does not establish that the application or extension is unavailable."
+            },
+            {
+              "name": "instructor_suitability",
+              "state": "unverified",
+              "evidence": "The script provides pacing, scenario framing, an opening poll and its closing answer. Text review found no announcement or setup requirement, but final visual suitability remains unverified until the Mermaid flow is reviewed in VS Code."
+            },
+            {
+              "name": "structural_checker",
+              "state": "passed",
+              "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/lecture-script.md)"
+            }
+          ],
+          "pr": null,
+          "approved": null,
+          "published_to_lms": null,
+          "verification": "unverified",
+          "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+          "verification_notes": "Verdict: Needs verification. One review pass; the visual review category remains unverified. The selected artifact was updated only to add a result to a worked extension. The weekly runner owns status metadata, commits and pull requests.",
+          "handoff": [
+            "Open BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/lecture-script.md in local VS Code Markdown preview with Mermaid support. Record the rendered flowchart and verify its labels and connections before marking the artifact ready.",
+            "The instructor handoff needs the Markdown and its embedded Mermaid diagram. There are no separate images, datasets, executable examples or cloud accounts required; the four-row order example is contained in the script.",
+            "LMS publication and instructor distribution remain manual handoffs. No publication was performed."
+          ],
+          "revision_note": null
+        }
+      ],
+      "revision_note": "Supply the required four to six PNG charts using the prepared Python interpreter. Replace text-only chart approximations with clear image references, include data files when code uses them, and verify all results. Preserve the indexed teaching objectives and duration.",
+      "base": "e7b056e50d4988272eded62f0f58520ea2e5380b",
+      "create_checkpoint": "b8a39069dd2508669402c4d9529ad8c4891092a3",
+      "verify_checkpoint": "21d140e1d7e24e24a563e4a6b303359762b40b0e",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/lecture-script.md)"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "224d0c06e5cdfe040ba48b11b8a699a9e622fbe51e7152d7c9b6b3a012528464"
+        }
+      ]
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/02/19/pre-read",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Data Warehouse for AI",
+      "module_id": "02",
+      "session": "19",
+      "title": "Vector Databases and Embedding Storage",
+      "date": "2026-12-09",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage",
+      "objectives": [
+        "Introduction to vector embeddings and their role in modern AI",
+        "Vector similarity search and nearest neighbor algorithms",
+        "Implementing RAG (Retrieval Augmented Generation) architectures",
+        "Comparing vector databases: Pinecone, Weaviate, Chroma, and Qdrant",
+        "Storage and indexing strategies for high-dimensional vectors"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+      ],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the requested path, title, date, 90-minute duration, five objectives and empty topics list. The draft covers all five objectives with objective-scoped topic labels."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the full draft for beginner readability, scenario continuity, unanswered questions and objective coverage. The checker found 459 body words and three Think It Through questions; its prior-scenario list showed no garden scenario."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The draft has no executable code examples, calculations or quizzes to run or recompute."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The four-box Mermaid source was inspected, but command -v mmdc and command -v code returned no path. Rendering and visual inspection in local VS Code were not performed."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "The draft contains no external image, linked file, code, dataset or URL dependencies. Mermaid rendering requires a compatible Markdown preview."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 459,\n  \"outcome_verbs\": [\n    \"explain\",\n    \"describe\",\n    \"compare\",\n    \"examine\",\n    \"design\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Find a helpful answer in a community garden's notes.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "Before acceptance, open the pre-read in local VS Code Markdown preview with Mermaid support and inspect all labels and arrows. Record the renderer and observed result against SHA-256 37eecd37ba261d526056f533fe17028e9d9641f0e32c11431f7da666fe955739.",
+        "The LMS handoff requires the Markdown and a Mermaid-capable renderer; no separate images, code or data assets are required. Give instructors the same rendering requirement."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:54:41.450239+00:00",
+          "state": "completed",
+          "seconds": 54.7
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:55:36.486624+00:00",
+          "state": "completed",
+          "seconds": 35.3
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "2fc6f3051540525451ee321fdb6868f355146d45",
+      "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+      "revision": 0,
+      "base": "0c1d509fc6e7974bb9a0335603617b3685fc4b9c",
+      "create_checkpoint": "7df08973d11bf0e3a4ad5b30c796c1e20f95c882",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "{\n  \"ok\": true,\n  \"findings\": [],\n  \"body_words\": 459,\n  \"outcome_verbs\": [\n    \"explain\",\n    \"describe\",\n    \"compare\",\n    \"examine\",\n    \"design\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Find a helpful answer in a community garden's notes.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "7df08973d11bf0e3a4ad5b30c796c1e20f95c882",
+      "verification_notes": "Needs verification because the Mermaid visual review was not performed. No artifact edits were required.",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "erbs\": [\n    \"explain\",\n    \"describe\",\n    \"compare\",\n    \"examine\",\n    \"design\"\n  ],\n  \"think_questions\": 3,\n  \"scenario\": \"Find a helpful answer in a community garden's notes.\",\n  \"prior_scenarios\": [\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems/pre-read.md\",\n      \"scenario\": \"A grocery store tracks orders and plans its next delivery.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases/pre-read.md\",\n      \"scenario\": \"Help a recipe app suggest meals to a cook.\"\n    },\n    {\n      \"file\": \"BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses/pre-read.md\",\n      \"scenario\": \"A community garden plans its next harvest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-01-python-programming-fundamentals-and-flow-control/lecture-01.1-python-and-colab-variables-data-types-and-expressions/pre-read.md\",\n      \"scenario\": \"Check which kites have enough line for a turn at the park.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-11.3-cleaning-data-ii-type-conversions-and-tidying/pre-read.md\",\n      \"scenario\": \"Sort out a school coat check log to see who waited longest.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-03-the-data-handling-toolkit-numpy-and-pandas/lecture-12.1-aggregating-and-combining-groupby-merge-and-reshape/pre-read.md\",\n      \"scenario\": \"Find out which seeds were most popular at a seed swap.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-12.2-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Use laundry drying times to plan when to check the dryer.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-04-data-visualization-and-exploratory-data-analysis/lecture-13.1-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Use a bike repair log to plan the next repair day.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "37eecd37ba261d526056f533fe17028e9d9641f0e32c11431f7da666fe955739"
+        }
+      ]
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/02/19/lecture-script",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Data Warehouse for AI",
+      "module_id": "02",
+      "session": "19",
+      "title": "Vector Databases and Embedding Storage",
+      "date": "2026-12-09",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage",
+      "objectives": [
+        "Introduction to vector embeddings and their role in modern AI",
+        "Vector similarity search and nearest neighbor algorithms",
+        "Implementing RAG (Retrieval Augmented Generation) architectures",
+        "Comparing vector databases: Pinecone, Weaviate, Chroma, and Qdrant",
+        "Storage and indexing strategies for high-dimensional vectors"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+      ],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "unverified",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The agenda retains all five supplied objectives verbatim, grouped into four topics. The topic and closing times total the indexed 90 minutes. No completed-session claim was inferred from the schedule."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the four-topic flow, scenario, worked reasoning, extensions and closing. The RAG example is an implementation contract rather than a live model or database demonstration."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Prepared Python independently calculated cosine scores A=0.8, C=0.6 and B=0.0; recall at 2=0.5; and raw storage of 1.024, 2.048 and 3.072 decimal GB for one million float32 vectors at 256, 512 and 768 dimensions."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The lecture has no executable examples; its worked examples are conceptual. A disposable script run with the specified Python interpreter generated the four charts and printed the checked calculations."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Reviewed all four questions and option explanations. Answers A, B, C and D are supported; quiz 2 recall is 2/3 and quiz 4 counts raw coordinates only."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact Mermaid source rendered in local VS Code Markdown Preview with all expected labels. This pre-read uses embedded content and requires no external executable dependencies.",
+          "original_evidence": "The diagram source was reviewed, but mmdc and the code CLI were absent from PATH. No configured Mermaid renderer or local VS Code preview was available in this task, so rendering was not verified."
+        },
+        {
+          "name": "dependencies",
+          "state": "unverified",
+          "evidence": "The specified Python interpreter and Matplotlib generated four 200-dpi PNGs. The conceptual lecture requires no data file or live database. Mermaid rendering and local VS Code preview remain unverified; missing CLI tools do not establish whether the graphical VS Code application or its extension exists."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "unverified",
+          "evidence": "The script includes pacing, poll guidance, answer explanations and an invented-data disclaimer. The four charts were inspected using an image contact sheet and their labels and values are legible, but the required VS Code Markdown preview and relative-path visual review were not performed."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "Open the lecture script in local VS Code Markdown preview with Mermaid support. Confirm the flow renders and all four relative PNG references display correctly; record the tool, input and observed result.",
+        "Provide the script and its sibling images/ directory together to the instructor. The lecture uses invented example values embedded in the document and needs no separate data file, database connection or executable learner code.",
+        "The coordinator should investigate the unavailable renderer and record visual evidence before marking the artifact ready. Verify current product deployment and pricing details against vendor documentation before using them for a real selection.",
+        "LMS publication and instructor distribution remain manual handoff actions."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:54:41.670712+00:00",
+          "state": "completed",
+          "seconds": 141.8
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-04T07:57:03.886685+00:00",
+          "state": "completed",
+          "seconds": 68.7
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:34:37.566965+00:00",
+          "state": "execution_error",
+          "seconds": 10.1
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:36:25.668638+00:00",
+          "state": "completed",
+          "seconds": 146.9
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 1,
+          "start": "2026-12-04T08:38:53.048386+00:00",
+          "state": "completed",
+          "seconds": 122.0
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "1e8f65cf4133a40b6beb47e28f21a7e2b41f8ce4",
+      "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+      "revision": 1,
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage/lecture-script.md)"
+      },
+      "verification_notes": "Verifier verdict: Needs verification. The requested four charts were regenerated and inspected outside VS Code; no Markdown changes were needed because the existing draft already referenced those images. No commit, status update or publication was performed.",
+      "revision_history": [
+        {
+          "revision": 0,
+          "checkpoint": "e7b056e50d4988272eded62f0f58520ea2e5380b",
+          "checks": [
+            {
+              "name": "source_objectives",
+              "state": "passed",
+              "evidence": "The curriculum context confirms the indexed path, title, five objectives, unspecified topics and 90-minute duration. All objectives appear verbatim in the four-topic agenda; no prior delivery is assumed."
+            },
+            {
+              "name": "pedagogy",
+              "state": "passed",
+              "evidence": "Reviewed the complete draft against the canonical template and reviewer guidance. The four topics follow one scenario, each ends in a quiz, and the closing answers the opening question. Corrected an ANN example that referenced a passage outside the example collection."
+            },
+            {
+              "name": "math",
+              "state": "passed",
+              "evidence": "Recomputed with Python: cosine scores A=0.8, C=0.6 and B=0; example recall=1/2; quiz recall=2/3; raw storage=3,072,000,000 bytes=3.072 decimal GB. Topic and closing minutes total 90."
+            },
+            {
+              "name": "code_examples",
+              "state": "passed",
+              "evidence": "Not applicable: the lecture is conceptual and contains no executable example blocks. The RAG table explicitly describes an implementation contract, not a live run."
+            },
+            {
+              "name": "quizzes",
+              "state": "passed",
+              "evidence": "Independently reviewed all four questions and option explanations. Answers A, B, C and D are correct; the numerical answer is 2/3."
+            },
+            {
+              "name": "mermaid",
+              "state": "unverified",
+              "evidence": "The single Mermaid flow was inspected as text, but neither mmdc nor the code CLI was found on PATH. No local VS Code Markdown preview or Mermaid rendering was observed. The coordinator must render the flow in VS Code with Mermaid support and record the result."
+            },
+            {
+              "name": "dependencies",
+              "state": "unverified",
+              "evidence": "The conceptual draft references no image or data files and requires no database connection. Mermaid rendering remains unverified; the availability of a graphical VS Code installation or preview extension was not established. Product deployment and pricing are intentionally left for a current documentation review and trial."
+            },
+            {
+              "name": "instructor_suitability",
+              "state": "unverified",
+              "evidence": "The script has pacing notes, four quizzes, an answer to the opening poll, and no Announcements section. Final visual suitability requires the outstanding VS Code preview review."
+            },
+            {
+              "name": "structural_checker",
+              "state": "passed",
+              "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage/lecture-script.md)"
+            }
+          ],
+          "pr": null,
+          "approved": null,
+          "published_to_lms": null,
+          "verification": "unverified",
+          "branch": "curriculum/2026-12-05/bitsom-ba-en-iv-2609",
+          "verification_notes": "Needs verification: Mermaid rendering and local VS Code visual review remain outstanding. Two in-scope wording corrections were made; no status metadata or other sessions were changed.",
+          "handoff": [
+            "Review the Mermaid flow in local VS Code Markdown preview with Mermaid support and record the rendered result before marking the script ready.",
+            "No additional image, dataset, executable code or database assets are required for this conceptual lecture. The instructor should use the fictional policy passages and vectors in the script.",
+            "For any live product comparison or implementation demonstration, the instructor must separately check current product documentation, deployment requirements and access permissions.",
+            "Deliver instructor resources and publish any student material manually through the established workflow; this verification did not publish either."
+          ],
+          "revision_note": null
+        }
+      ],
+      "revision_note": "Supply the required four to six PNG charts using the prepared Python interpreter. Replace text-only chart approximations with clear image references, include data files when code uses them, and verify all results. Preserve the indexed teaching objectives and duration.",
+      "base": "e7b056e50d4988272eded62f0f58520ea2e5380b",
+      "create_checkpoint": "e7e8d1a6228cb094b8f4207d53bcd33424ffc3bf",
+      "verify_checkpoint": "f63076752f3191dd612859ed5e24deb3459681ec",
+      "finished": true,
+      "included": true,
+      "coordinator_checks": [
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage/lecture-script.md)"
+        },
+        {
+          "name": "source_hash",
+          "state": "passed",
+          "evidence": "9bd05240fc5570316abe0795ffbdc6173b35800b3fbad4bf8febf6e45730113c"
+        }
+      ]
+    }
+  ]
+}

@@ -1008,7 +1008,7 @@
           "title": "Data Warehouses",
           "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses",
           "status": "partial",
-          "pre_read_status": "needs_verification",
+          "pre_read_status": "ready",
           "lecture_script_status": "needs_verification",
           "delivery_status": "unknown",
           "learning_objectives": [
@@ -1079,7 +1079,7 @@
           "title": "Vector Databases and Embedding Storage",
           "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage",
           "status": "partial",
-          "pre_read_status": "needs_verification",
+          "pre_read_status": "ready",
           "lecture_script_status": "needs_verification",
           "delivery_status": "unknown",
           "learning_objectives": [

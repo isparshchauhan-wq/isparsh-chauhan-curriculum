@@ -70,6 +70,8 @@ An embedding model maps an input, such as text, to a fixed-length list of number
 | B | Return an undamaged item. | $(0,1)$ |
 | C | Report damage and request a replacement. | $(0.6,0.8)$ |
 
+<p align="center"><img src="images/01_vectors.png" alt="Illustrative vectors Q, A, B and C shown on two coordinate axes" width="900"></p>
+
 #### <font color='#c2410c'>Logic Explanation</font>
 
 Compatible query and passage encoding paths must produce vectors in the same space; some models use different query and passage encoders or instructions. An embedding can support search without requiring the same words in both texts. It is a representation, not a policy or a promise that the passage is correct.
@@ -124,6 +126,8 @@ The vectors in the table have length $1$. Compare the question with every passag
 | C | $(1)(0.6)+(0)(0.8)$ | $0.6$ | 2 |
 | B | $(1)(0)+(0)(1)$ | $0$ | 3 |
 
+<p align="center"><img src="images/02_cosine_ranking.png" alt="Cosine similarities to Q: A 0.8, C 0.6, B 0.0" width="900"></p>
+
 #### <font color='#c2410c'>Logic Explanation</font>
 
 Exact nearest-neighbor search scores every eligible vector and returns the best $k$. Here $k=1$ returns A. Cosine is undefined for a zero vector; reject or handle it explicitly. Scores are similarities, not calibrated probabilities of a correct answer.
@@ -139,6 +143,8 @@ Approximate nearest-neighbor (ANN) methods use an index to visit a subset of can
 #### <font color='#c2410c'>Logic Explanation</font>
 
 Test with exact top-$k$ results on representative queries. Recall at $k$ is the number of exact top-$k$ items also returned by ANN divided by $k$, averaged across queries. If exact top-$2$ is A, C and ANN returns A, B, recall for this query is $1/2$. Specify filters and tie handling consistently in both runs.
+
+<p align="center"><img src="images/03_recall.png" alt="Of two exact top results, one is found and one is missed; recall at two is one half" width="900"></p>
 
 > <font color='green'>**Result**</font> An index is a measured speed–recall trade-off, not a guarantee of exact neighbors.
 
@@ -248,6 +254,10 @@ Run the same corpus, queries, model, metric, access filters and evaluation proto
 > <font color='purple'>**How much raw vector storage is needed for one million vectors with 768 float32 coordinates each?**</font>
 
 A float32 coordinate takes $4$ bytes. Thus $1{,}000{,}000\times768\times4=3{,}072{,}000{,}000$ bytes, or approximately $3.072$ GB in decimal units, for raw vectors only. IDs, source text, metadata, indexes, replication, backups and storage overhead add to this figure.
+
+<p align="center"><img src="images/04_storage.png" alt="Raw float32 storage for one million vectors: 1.024, 2.048 and 3.072 decimal GB at 256, 512 and 768 dimensions" width="900"></p>
+
+The chart applies the same calculation at $256$ and $512$ coordinates: $1.024$ and $2.048$ GB respectively.
 
 #### <font color='#c2410c'>Logic Explanation</font>
 

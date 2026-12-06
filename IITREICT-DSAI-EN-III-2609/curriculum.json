@@ -783,7 +783,7 @@
           "source_session": "13.1",
           "title": "Visualising Data I: Matplotlib and Distributions",
           "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions",
-          "status": "scaffold",
+          "status": "ready",
           "source_title": "Visualising Data I: Matplotlib and Distributions",
           "learning_objectives": [
             "Create core plots with Matplotlib",
@@ -805,15 +805,15 @@
             ]
           },
           "delivery_status": "unknown",
-          "pre_read_status": "scaffold",
-          "lecture_script_status": "scaffold",
+          "pre_read_status": "ready",
+          "lecture_script_status": "ready",
           "authoring_notes": []
         },
         {
           "source_session": "13.2",
           "title": "Visualising Data II: Seaborn for Relationships and Categories",
           "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories",
-          "status": "scaffold",
+          "status": "ready",
           "source_title": "Visualising Data II: Seaborn for Relationships and Categories",
           "learning_objectives": [
             "Use Seaborn for relationship and category plots",
@@ -835,8 +835,8 @@
             ]
           },
           "delivery_status": "unknown",
-          "pre_read_status": "scaffold",
-          "lecture_script_status": "scaffold",
+          "pre_read_status": "ready",
+          "lecture_script_status": "ready",
           "authoring_notes": []
         },
         {

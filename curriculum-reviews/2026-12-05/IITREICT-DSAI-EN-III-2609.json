@@ -1,0 +1,164 @@
+{
+  "week_start": "2026-12-05",
+  "week_end": "2026-12-11",
+  "batch": "IITREICT-DSAI-EN-III-2609",
+  "branch": "curriculum/2026-12-05/iitreict-dsai-en-iii-2609",
+  "tasks": [
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/13.1/pre-read",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "source_sha256": "971f3113c5c12ff8cb76bd9e25bc3f9542da38464a4355eeed051742bce59edd",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/13.1/lecture-script",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "source_sha256": "899849ce2c44ecb1a534378f69cef4d2e31f819163f2e09d31f741bc5e19b0dd",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/13.2/pre-read",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "source_sha256": "31f69e90f9cdb2792fc831dea2d7469b4edf9396696e5fe84857a52be2d16a3e",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/13.2/lecture-script",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "source_sha256": "48f113aad247ddde5a8205884523fd110f3e3e20046071558bb80a04de7f230a",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        }
+      ]
+    }
+  ]
+}

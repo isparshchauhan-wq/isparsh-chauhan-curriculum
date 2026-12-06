@@ -430,7 +430,7 @@ Window Functions; Ranking; Running Totals; Cohort-style Analysis
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 2
 - Scheduled date: 2026-12-07; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 
@@ -447,7 +447,7 @@ Matplotlib; Distributions; Chart Anatomy
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 2
 - Scheduled date: 2026-12-09; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 

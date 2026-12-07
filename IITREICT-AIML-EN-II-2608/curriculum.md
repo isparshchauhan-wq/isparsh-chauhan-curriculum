@@ -522,7 +522,7 @@ Exploratory Data Analysis; End-to-End Workflow
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 3
 - Scheduled date: 2026-12-12; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: partial
 
 **Source learning objectives**
 
@@ -540,7 +540,7 @@ Descriptive Statistics; Central Tendency; Variance; Distributions
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 3
 - Scheduled date: 2026-12-13; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: partial
 
 **Source learning objectives**
 

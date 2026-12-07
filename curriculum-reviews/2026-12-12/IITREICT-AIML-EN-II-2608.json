@@ -1,0 +1,168 @@
+{
+  "week_start": "2026-12-12",
+  "week_end": "2026-12-18",
+  "batch": "IITREICT-AIML-EN-II-2608",
+  "branch": "curriculum/2026-12-12/iitreict-aiml-en-ii-2608",
+  "tasks": [
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/14.3/pre-read",
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.3-descriptive-statistical-analysis",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid_rendered",
+          "state": "passed"
+        },
+        {
+          "name": "code_outputs",
+          "state": "passed"
+        },
+        {
+          "name": "quiz_answers",
+          "state": "passed"
+        },
+        {
+          "name": "assets",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "d2f064a9d865d338cfbb60c01f39e9f6a3ed5517040f4c0f2be08c949afb7c50"
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/14.3/lecture-script",
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.3-descriptive-statistical-analysis",
+      "artifact": "lecture-script",
+      "verification": "unverified",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid_rendered",
+          "state": "passed"
+        },
+        {
+          "name": "code_outputs",
+          "state": "passed"
+        },
+        {
+          "name": "quiz_answers",
+          "state": "passed"
+        },
+        {
+          "name": "assets",
+          "state": "passed"
+        },
+        {
+          "name": "vscode_terminal_execution",
+          "state": "unverified"
+        }
+      ],
+      "source_sha256": "b1a590d9906a888312cfd3a103cbcb5c9ae87abcddc2de304525c750c50e0a00"
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/15.1/pre-read",
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.1-feature-engineering-strategies",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid_rendered",
+          "state": "passed"
+        },
+        {
+          "name": "code_outputs",
+          "state": "passed"
+        },
+        {
+          "name": "quiz_answers",
+          "state": "passed"
+        },
+        {
+          "name": "assets",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "db030f63eae4c8c13404184ee877f791812fd8ed0a939f3cb21a66b44a88c623"
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/15.1/lecture-script",
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.1-feature-engineering-strategies",
+      "artifact": "lecture-script",
+      "verification": "unverified",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid_rendered",
+          "state": "passed"
+        },
+        {
+          "name": "code_outputs",
+          "state": "passed"
+        },
+        {
+          "name": "quiz_answers",
+          "state": "passed"
+        },
+        {
+          "name": "assets",
+          "state": "passed"
+        },
+        {
+          "name": "vscode_terminal_execution",
+          "state": "unverified"
+        }
+      ],
+      "source_sha256": "c719738b190943cc1b36c81d006d87936deee99f5b46f0a1a07f9cdf0e3732df"
+    }
+  ],
+  "limitations": [
+    "All 12 Python examples executed locally and matched their expected outputs. Re-execution through VS Code Terminal remains unverified because native controls did not respond. Lecture readiness remains needs_verification until this check is completed."
+  ],
+  "data_origin": "Invented for teaching; company names provide scenario framing only."
+}

@@ -1,0 +1,121 @@
+order_date,description,channel,priority,items,basket_value,returned
+2025-12-01,milk,store,medium,1,100,1
+2025-12-02,whole grain bread,web,high,8,5000,0
+2025-12-03,tea bags,web,high,2,956,0
+2025-12-04,whole grain bread,app,medium,4,637,1
+2025-12-05,tea bags,app,medium,2,1091,1
+2025-12-06,milk,app,high,3,757,0
+2025-12-07,whole grain bread,app,medium,2,1929,1
+2025-12-08,milk,app,high,8,1644,1
+2025-12-09,milk,web,high,8,1654,0
+2025-12-10,whole grain bread,web,low,5,848,0
+2025-12-11,fresh fruit,app,medium,8,1425,1
+2025-12-12,whole grain bread,app,high,2,157,1
+2025-12-13,fresh fruit,app,low,7,1972,1
+2025-12-14,fresh fruit,web,low,8,1769,1
+2025-12-15,fresh fruit,app,high,2,1984,0
+2025-12-16,tea bags,app,high,6,334,1
+2025-12-17,fresh fruit,app,medium,5,467,0
+2025-12-18,whole grain bread,web,medium,4,1323,0
+2025-12-19,milk,web,low,1,859,0
+2025-12-20,whole grain bread,store,low,5,1873,1
+2025-12-21,whole grain bread,web,high,3,1306,1
+2025-12-22,fresh fruit,web,medium,6,520,1
+2025-12-23,fresh fruit,app,medium,3,1968,1
+2025-12-24,tea bags,web,medium,7,314,1
+2025-12-25,whole grain bread,store,high,4,184,0
+2025-12-26,milk,app,medium,7,153,0
+2025-12-27,whole grain bread,web,low,2,380,0
+2025-12-28,whole grain bread,web,medium,3,847,1
+2025-12-29,milk,app,low,6,476,1
+2025-12-30,fresh fruit,store,medium,6,659,1
+2025-12-31,whole grain bread,store,high,8,1851,1
+2026-01-01,tea bags,app,medium,1,1807,1
+2026-01-02,fresh fruit,app,low,6,156,1
+2026-01-03,milk,web,low,1,1199,0
+2026-01-04,tea bags,app,medium,3,404,0
+2026-01-05,tea bags,app,low,2,1386,0
+2026-01-06,milk,web,medium,1,219,0
+2026-01-07,fresh fruit,app,low,1,1026,0
+2026-01-08,tea bags,app,medium,2,1614,0
+2026-01-09,tea bags,app,medium,4,1942,1
+2026-01-10,fresh fruit,web,low,3,1379,0
+2026-01-11,whole grain bread,store,low,2,1572,0
+2026-01-12,fresh fruit,app,low,6,352,0
+2026-01-13,fresh fruit,web,high,5,1002,0
+2026-01-14,fresh fruit,app,medium,1,848,1
+2026-01-15,fresh fruit,store,medium,5,1874,0
+2026-01-16,tea bags,app,medium,7,1952,1
+2026-01-17,fresh fruit,app,high,2,1827,1
+2026-01-18,tea bags,app,high,7,528,0
+2026-01-19,whole grain bread,web,low,4,1727,1
+2026-01-20,tea bags,web,low,4,1248,0
+2026-01-21,whole grain bread,app,medium,1,321,1
+2026-01-22,fresh fruit,web,high,8,395,0
+2026-01-23,milk,app,high,1,1141,0
+2026-01-24,whole grain bread,app,medium,2,1594,0
+2026-01-25,fresh fruit,web,medium,7,954,0
+2026-01-26,fresh fruit,store,low,2,675,1
+2026-01-27,fresh fruit,store,low,1,688,1
+2026-01-28,milk,app,high,8,537,1
+2026-01-29,tea bags,app,medium,2,1788,1
+2026-01-30,tea bags,app,medium,1,194,0
+2026-01-31,tea bags,store,medium,1,1503,1
+2026-02-01,tea bags,web,high,5,1672,0
+2026-02-02,fresh fruit,web,medium,6,286,0
+2026-02-03,whole grain bread,app,low,8,1693,1
+2026-02-04,tea bags,app,low,3,1858,0
+2026-02-05,tea bags,web,low,3,661,0
+2026-02-06,tea bags,app,high,5,333,0
+2026-02-07,milk,app,low,1,992,0
+2026-02-08,whole grain bread,app,high,2,1262,0
+2026-02-09,milk,app,low,3,160,0
+2026-02-10,tea bags,web,medium,6,859,0
+2026-02-11,fresh fruit,web,high,4,1345,0
+2026-02-12,milk,web,high,4,1301,0
+2026-02-13,whole grain bread,app,high,7,334,1
+2026-02-14,fresh fruit,store,high,1,1974,1
+2026-02-15,tea bags,app,medium,8,307,1
+2026-02-16,milk,app,low,6,613,1
+2026-02-17,fresh fruit,app,medium,5,1708,0
+2026-02-18,tea bags,app,low,2,430,1
+2026-02-19,fresh fruit,app,high,3,1732,0
+2026-02-20,milk,web,medium,4,1483,0
+2026-02-21,milk,app,low,4,691,1
+2026-02-22,tea bags,web,high,7,609,1
+2026-02-23,fresh fruit,app,high,8,798,1
+2026-02-24,milk,app,high,2,361,0
+2026-02-25,milk,app,high,1,213,0
+2026-02-26,tea bags,app,high,6,1100,0
+2026-02-27,milk,app,low,6,1665,0
+2026-02-28,fresh fruit,app,medium,5,1297,0
+2026-03-01,whole grain bread,app,low,6,304,0
+2026-03-02,fresh fruit,web,low,3,1888,1
+2026-03-03,whole grain bread,web,medium,1,336,0
+2026-03-04,whole grain bread,app,medium,6,1161,1
+2026-03-05,whole grain bread,app,low,3,1830,1
+2026-03-06,fresh fruit,web,high,5,1637,1
+2026-03-07,tea bags,app,high,7,1560,1
+2026-03-08,milk,app,medium,5,1933,0
+2026-03-09,whole grain bread,web,high,4,766,1
+2026-03-10,whole grain bread,web,medium,7,252,1
+2026-03-11,whole grain bread,app,low,1,1578,1
+2026-03-12,tea bags,app,low,5,392,0
+2026-03-13,tea bags,app,medium,3,186,0
+2026-03-14,fresh fruit,app,high,5,116,1
+2026-03-15,fresh fruit,web,medium,2,1477,0
+2026-03-16,milk,app,low,2,1940,1
+2026-03-17,milk,store,high,7,1318,1
+2026-03-18,whole grain bread,web,medium,6,1016,0
+2026-03-19,tea bags,app,medium,1,270,0
+2026-03-20,fresh fruit,web,medium,2,806,0
+2026-03-21,tea bags,web,high,7,950,1
+2026-03-22,whole grain bread,app,medium,5,1366,1
+2026-03-23,whole grain bread,app,high,1,1929,1
+2026-03-24,tea bags,app,low,8,1189,0
+2026-03-25,fresh fruit,web,low,1,234,1
+2026-03-26,fresh fruit,web,medium,4,351,1
+2026-03-27,whole grain bread,web,high,4,1331,1
+2026-03-28,whole grain bread,store,low,1,657,1
+2026-03-29,fresh fruit,app,medium,6,296,1
+2026-03-30,tea bags,web,medium,7,1687,0

@@ -952,7 +952,7 @@
               "source_session": "14.3",
               "title": "Descriptive Statistical Analysis",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-14.3-descriptive-statistical-analysis",
-              "status": "scaffold",
+              "status": "partial",
               "source_title": "Descriptive Statistical Analysis",
               "learning_objectives": [
                 "Summarise a dataset with measures of central tendency: mean, median, and mode",
@@ -976,15 +976,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "needs_verification",
               "authoring_notes": []
             },
             {
               "source_session": "15.1",
               "title": "Feature Engineering Strategies",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.1-feature-engineering-strategies",
-              "status": "scaffold",
+              "status": "partial",
               "source_title": "Feature Engineering Strategies",
               "learning_objectives": [
                 "Explain why models learn from features, not raw data",
@@ -1008,8 +1008,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "needs_verification",
               "authoring_notes": []
             },
             {

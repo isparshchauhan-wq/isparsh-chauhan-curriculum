@@ -1,0 +1,121 @@
+order_id,city,items,unit_price
+F001,  muMbai  ,2,125.5
+F002,PUNE,1,80.0
+F003,  Delhi ,3,90.0
+F004,PUNE,2,125.5
+F005,delhi,2,80
+F006,,3,80
+F007, Bengaluru ,3,80
+F008, Mumbai ,0,90
+F009, Bengaluru ,2,0
+F010,PUNE,1,80
+F011, Mumbai ,2,125.5
+F012, Bengaluru ,2,0
+F013,delhi,3,125.5
+F014, Mumbai ,10,90
+F015, Mumbai ,1,0
+F016, Mumbai ,0,125.5
+F017,PUNE,3,90
+F018,,2,80
+F019,PUNE,10,0
+F020,,1,0
+F021,PUNE,1,500
+F022, Mumbai ,0,500
+F023,,3,125.5
+F024,PUNE,2,80
+F025, Bengaluru ,2,90
+F026,delhi,2,500
+F027,,2,125.5
+F028,,2,0
+F029, Mumbai ,1,125.5
+F030, Mumbai ,2,0
+F031, Bengaluru ,3,500
+F032,PUNE,3,500
+F033,delhi,3,500
+F034, Mumbai ,1,80
+F035,delhi,2,90
+F036, Bengaluru ,2,80
+F037, Mumbai ,1,0
+F038,PUNE,2,90
+F039,PUNE,10,0
+F040, Bengaluru ,10,80
+F041,,1,500
+F042, Mumbai ,2,125.5
+F043, Bengaluru ,2,80
+F044,PUNE,1,500
+F045, Mumbai ,2,125.5
+F046,,0,90
+F047, Mumbai ,2,90
+F048, Mumbai ,2,80
+F049,PUNE,2,0
+F050,delhi,10,80
+F051,PUNE,10,125.5
+F052, Mumbai ,2,80
+F053, Bengaluru ,10,125.5
+F054, Mumbai ,1,90
+F055,PUNE,2,500
+F056,,2,500
+F057,,2,80
+F058, Bengaluru ,3,90
+F059,PUNE,10,0
+F060,,10,80
+F061, Mumbai ,2,500
+F062,delhi,10,80
+F063, Bengaluru ,2,90
+F064,,1,80
+F065,PUNE,0,125.5
+F066, Mumbai ,1,0
+F067,,1,0
+F068, Mumbai ,10,90
+F069,PUNE,2,500
+F070,delhi,2,125.5
+F071,PUNE,3,80
+F072,PUNE,1,125.5
+F073,PUNE,10,500
+F074, Mumbai ,3,500
+F075, Mumbai ,0,125.5
+F076,,0,125.5
+F077, Bengaluru ,1,80
+F078,delhi,10,500
+F079,delhi,10,0
+F080,PUNE,2,80
+F081,delhi,10,90
+F082, Bengaluru ,3,125.5
+F083, Bengaluru ,0,500
+F084, Bengaluru ,0,500
+F085, Bengaluru ,10,90
+F086, Bengaluru ,2,90
+F087, Bengaluru ,3,500
+F088,PUNE,0,500
+F089,delhi,1,90
+F090, Mumbai ,2,125.5
+F091, Mumbai ,0,0
+F092,,3,500
+F093, Mumbai ,10,125.5
+F094,,3,500
+F095,,2,0
+F096,PUNE,0,0
+F097,,0,80
+F098,delhi,10,500
+F099,,10,125.5
+F100,,1,125.5
+F101,,2,125.5
+F102,PUNE,10,0
+F103, Mumbai ,2,80
+F104,,2,500
+F105,PUNE,2,500
+F106, Bengaluru ,10,90
+F107,PUNE,2,125.5
+F108,,2,500
+F109,,3,0
+F110,PUNE,2,80
+F111,delhi,2,80
+F112, Mumbai ,3,80
+F113, Mumbai ,3,90
+F114, Bengaluru ,2,125.5
+F115, Mumbai ,1,125.5
+F116,PUNE,10,90
+F117,delhi,10,500
+F118,PUNE,2,0
+F119, Mumbai ,2,500
+F120,delhi,1,500

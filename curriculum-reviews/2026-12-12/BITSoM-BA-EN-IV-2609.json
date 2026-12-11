@@ -1,0 +1,205 @@
+{
+  "week_start": "2026-12-12",
+  "week_end": "2026-12-18",
+  "batch": "BITSoM-BA-EN-IV-2609",
+  "branch": "curriculum/2026-12-12/bitsom-ba-en-iv-2609",
+  "tasks": [
+    {
+      "id": "BITSoM-BA-EN-IV-2609/02/20/pre-read",
+      "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-20-data-lakes",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "aa704f6ec14dd23602a129c1402aff3201dd1521dd15772dc9ffbb4554ccd782"
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/02/20/lecture-script",
+      "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-20-data-lakes",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "chart_inspection",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "7017287097f5fa79d217735ea9f5f9510a3e2a5a8d4134bb52729c0604acb527"
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/03/21/pre-read",
+      "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-21-introduction-to-python-syntax-strings-and-control-flow",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "0a485051ba52e64a0a8186447c57851f3a1bb9e3e3458f0174373ae9e8638065"
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/03/21/lecture-script",
+      "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-21-introduction-to-python-syntax-strings-and-control-flow",
+      "artifact": "lecture-script",
+      "verification": "unverified",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "chart_inspection",
+          "state": "passed"
+        },
+        {
+          "name": "vscode_terminal_execution",
+          "state": "unverified"
+        }
+      ],
+      "source_sha256": "372fc0e604f0aa178131c234edeeaf4d32ddc4c03e35b8c5fce1494468ba48f7"
+    }
+  ],
+  "limitations": [
+    "Data Lakes is a conceptual, no-learner-code session; its code-block checker warning is expected. Media locations and all storage rates are illustrative; cloud services were not provisioned.",
+    "All nine Python lecture blocks and the pre-read preview executed locally with exact outputs. Final rerun through VS Code Terminal remains unverified after native controls disconnected; Session 21 lecture readiness remains needs_verification."
+  ],
+  "verification_summary": {
+    "independent_review": true,
+    "mermaid_diagrams_rendered": 4,
+    "charts_inspected": 8,
+    "python_lecture_blocks_executed": 9,
+    "python_preread_blocks_executed": 1,
+    "repository_tests_passed": 51
+  },
+  "data_origin": "Invented for teaching; company names provide scenario framing only."
+}

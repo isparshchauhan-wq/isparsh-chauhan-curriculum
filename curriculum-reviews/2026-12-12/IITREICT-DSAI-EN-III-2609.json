@@ -1,0 +1,223 @@
+{
+  "week_start": "2026-12-12",
+  "week_end": "2026-12-18",
+  "batch": "IITREICT-DSAI-EN-III-2609",
+  "branch": "curriculum/2026-12-12/iitreict-dsai-en-iii-2609",
+  "tasks": [
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/14.1/pre-read",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "f4b1c5f1d67d0a6887615920b681cd853d3702f4c2d39a33772976b5b8604be5"
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/14.1/lecture-script",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "chart_inspection",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "vscode_terminal_execution",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "6daf32e8638ead0d1de218d1c4c11661653e0590258bef89c8ee496e1c928c8a"
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/14.2/pre-read",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "2fee53622717ed14b835c832997cdde4b0ccfd24ba147f92e47951aedc011cc2"
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/03b/14.2/lecture-script",
+      "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "independent_review",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "chart_inspection",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "vscode_terminal_execution",
+          "state": "passed"
+        }
+      ],
+      "source_sha256": "f41febbc8c54ef39f2170702f5cf9a4a1247e071686e2dfc567a4f27c179c2c5"
+    }
+  ],
+  "verification_summary": {
+    "independent_review": true,
+    "mermaid_diagrams_rendered": 4,
+    "charts_inspected": 8,
+    "python_lecture_blocks_executed": 7,
+    "python_preread_blocks_executed": 0,
+    "repository_tests_passed": 51,
+    "execution_surface": "VS Code Terminal"
+  },
+  "data_provenance": {
+    "14.1": "120 invented orders; company framing only.",
+    "14.2": "Real Palmer Penguins CC0 source (344 records); purposive first 40 rows per species (120 total), 119 retained for required measurements. Stakeholder framing alone is invented. Source attribution and selection method accompany the dataset."
+  },
+  "limitations": [
+    "Session 14.1 is conceptual, with no learner Python; supporting calculations are executed. Its no-code checker warning is expected.",
+    "Delivery observations do not prove causation. The purposive penguin subset does not establish population-level conclusions."
+  ],
+  "unverified_checks": [],
+  "model_policy": {
+    "creator_model": "gpt-6.1-terra",
+    "creator_reasoning_effort": "high",
+    "verifier_model": "gpt-6.1-terra",
+    "verifier_reasoning_effort": "high",
+    "independent_roles": true
+  },
+  "visual_recovery": "Blank Mermaid webviews recovered using VS Code Reload Window and Refresh Preview; all four diagrams rendered and inspected. No security settings changed.",
+  "benchmark": "Interrupted execution across turns; does not establish a complete under-30-minute benchmark."
+}

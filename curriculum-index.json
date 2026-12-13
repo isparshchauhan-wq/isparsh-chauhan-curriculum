@@ -2792,7 +2792,7 @@
               "source_session": "14.1",
               "title": "Data Storytelling: Turning Charts into Business Insights",
               "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Data Storytelling: Turning Charts into Business Insights",
               "learning_objectives": [
                 "Turn a chart into a clear business insight",
@@ -2814,15 +2814,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "14.2",
               "title": "Exploratory Data Analysis: An End-to-End Practice",
               "path": "IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Exploratory Data Analysis: An End-to-End Practice",
               "learning_objectives": [
                 "Run an end-to-end exploratory data analysis on a real dataset",
@@ -2844,8 +2844,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             }
           ]

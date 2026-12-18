@@ -592,7 +592,7 @@ ML Workflow; scikit-learn workflow; Supervised vs Unsupervised
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 3
 - Scheduled date: 2026-12-24; duration: 90 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: partial
 
 **Source learning objectives**
 

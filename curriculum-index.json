@@ -1077,7 +1077,7 @@
               "source_session": "16.2",
               "title": "Master Class: Vectors & Linear Algebra — The Mathematics of Space and Direction",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.2-master-class-vectors-and-linear-algebra-the-mathematics-of-space-and-direction",
-              "status": "scaffold",
+              "status": "partial",
               "source_title": "Master Class: Vectors & Linear Algebra The Mathematics of Space and Direction",
               "learning_objectives": [
                 "Add, subtract, and scale vectors both geometrically (arrows) and numerically",
@@ -1096,7 +1096,7 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
+              "pre_read_status": "needs_verification",
               "lecture_script_status": "scaffold",
               "authoring_notes": [
                 "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",

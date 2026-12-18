@@ -5059,7 +5059,7 @@
               "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-23-advanced-data-structures-and-error-handling",
               "status": "partial",
               "pre_read_status": "needs_verification",
-              "lecture_script_status": "scaffold",
+              "lecture_script_status": "needs_verification",
               "delivery_status": "unknown",
               "learning_objectives": [
                 "Advanced List operations (sorting, copying)",

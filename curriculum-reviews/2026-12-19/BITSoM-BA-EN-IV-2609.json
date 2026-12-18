@@ -1,0 +1,155 @@
+{
+  "week_start": "2026-12-19",
+  "week_end": "2026-12-25",
+  "batch": "BITSoM-BA-EN-IV-2609",
+  "checks": [
+    {
+      "session": "22",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "session": "22",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "session": "23",
+      "artifact": "pre-read",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "session": "23",
+      "artifact": "lecture-script",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed"
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed"
+        },
+        {
+          "name": "math",
+          "state": "passed"
+        },
+        {
+          "name": "code_examples",
+          "state": "passed"
+        },
+        {
+          "name": "quizzes",
+          "state": "passed"
+        },
+        {
+          "name": "mermaid",
+          "state": "passed"
+        },
+        {
+          "name": "dependencies",
+          "state": "passed"
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed"
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed"
+        }
+      ]
+    }
+  ]
+}

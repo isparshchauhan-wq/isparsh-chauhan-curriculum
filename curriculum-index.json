@@ -5002,7 +5002,7 @@
               "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-22-control-flow-and-data-structures",
               "status": "partial",
               "pre_read_status": "needs_verification",
-              "lecture_script_status": "scaffold",
+              "lecture_script_status": "needs_verification",
               "delivery_status": "unknown",
               "learning_objectives": [
                 "Boolean expressions and conditional logic (if, elif, else)",

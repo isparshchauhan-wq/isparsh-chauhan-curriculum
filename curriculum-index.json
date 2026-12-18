@@ -1016,7 +1016,7 @@
               "source_session": "15.2",
               "title": "Feature Scaling and Normalization",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.2-feature-scaling-and-normalization",
-              "status": "partial",
+              "status": "ready",
               "source_title": "Feature Scaling and Normalization",
               "learning_objectives": [
                 "Explain why differing feature scales distort many ML algorithms",
@@ -1039,15 +1039,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "needs_verification",
-              "lecture_script_status": "needs_verification",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "16.1",
               "title": "The Machine Learning Workflow",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.1-the-machine-learning-workflow",
-              "status": "partial",
+              "status": "ready",
               "source_title": "The Machine Learning Workflow",
               "learning_objectives": [
                 "Describe the ML workflow from problem framing to evaluation",
@@ -1069,15 +1069,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "needs_verification",
-              "lecture_script_status": "needs_verification",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "16.2",
               "title": "Master Class: Vectors & Linear Algebra — The Mathematics of Space and Direction",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.2-master-class-vectors-and-linear-algebra-the-mathematics-of-space-and-direction",
-              "status": "partial",
+              "status": "ready",
               "source_title": "Master Class: Vectors & Linear Algebra The Mathematics of Space and Direction",
               "learning_objectives": [
                 "Add, subtract, and scale vectors both geometrically (arrows) and numerically",
@@ -1096,8 +1096,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "needs_verification",
-              "lecture_script_status": "needs_verification",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": [
                 "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
                 "The source does not separately enumerate topics for this row; derive an explicit teaching plan from the objectives before authoring."

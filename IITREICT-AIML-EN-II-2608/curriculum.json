@@ -1011,7 +1011,7 @@
           "source_session": "15.2",
           "title": "Feature Scaling and Normalization",
           "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.2-feature-scaling-and-normalization",
-          "status": "scaffold",
+          "status": "partial",
           "source_title": "Feature Scaling and Normalization",
           "learning_objectives": [
             "Explain why differing feature scales distort many ML algorithms",
@@ -1034,7 +1034,7 @@
             ]
           },
           "delivery_status": "unknown",
-          "pre_read_status": "scaffold",
+          "pre_read_status": "needs_verification",
           "lecture_script_status": "scaffold",
           "authoring_notes": []
         },

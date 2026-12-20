@@ -2860,7 +2860,7 @@
               "source_session": "15.1",
               "title": "Math Foundations for Data Science",
               "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Math Foundations for Data Science",
               "learning_objectives": [
                 "Apply transformations: scaling, logs, and exponentials, and explain when each helps",
@@ -2884,15 +2884,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "15.2",
               "title": "Probability and Distributions",
               "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Probability and Distributions",
               "learning_objectives": [
                 "Reason about uncertainty with basic and conditional probability",
@@ -2914,8 +2914,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {

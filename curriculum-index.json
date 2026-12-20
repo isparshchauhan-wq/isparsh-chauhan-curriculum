@@ -3726,7 +3726,1596 @@
       "modules": [
         {
           "module_id": "01a",
-          "title": "Foundations of Business Analytics & Data S…18298 tokens truncated…tegories",
+          "title": "Foundations of Business Analytics & Data Science",
+          "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science",
+          "title_status": "source-aligned",
+          "sessions": [
+            {
+              "source_session": "1",
+              "title": "Introduction to Business Analytics & Problem Framing",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-01-introduction-to-business-analytics-and-problem-framing",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Overview of business analytics domain",
+                "Importance of framing problems correctly",
+                "Examples of business questions",
+                "Methodology for defining problem scope and success metrics"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "1.1",
+                  "page": 1,
+                  "text": "Overview of business analytics domain",
+                  "covered": false
+                },
+                {
+                  "id": "1.2",
+                  "page": 1,
+                  "text": "Importance of framing problems correctly",
+                  "covered": false
+                },
+                {
+                  "id": "1.3",
+                  "page": 1,
+                  "text": "Examples of business questions",
+                  "covered": false
+                },
+                {
+                  "id": "1.4",
+                  "page": 1,
+                  "text": "Methodology for defining problem scope and success metrics",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-03",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "2",
+              "title": "Understanding Data Distributions",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-02-understanding-data-distributions",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Understanding KPIs and their role",
+                "Characteristics of good KPIs",
+                "Linking KPIs to business objectives",
+                "Interactive exercise selecting KPIs for a sample scenario"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "2.1",
+                  "page": 1,
+                  "text": "Understanding KPIs and their role",
+                  "covered": false
+                },
+                {
+                  "id": "2.2",
+                  "page": 1,
+                  "text": "Characteristics of good KPIs",
+                  "covered": false
+                },
+                {
+                  "id": "2.3",
+                  "page": 1,
+                  "text": "Linking KPIs to business objectives",
+                  "covered": false
+                },
+                {
+                  "id": "2.4",
+                  "page": 1,
+                  "text": "Interactive exercise selecting KPIs for a sample scenario",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-07",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "3",
+              "title": "Hypothesis Testing Fundamentals",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-03-hypothesis-testing-fundamentals",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Excel basics for analytics (formulas, references)",
+                "Building a simple financial or sales model",
+                "What-if analysis",
+                "Scenario planning using Excel"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "3.1",
+                  "page": 1,
+                  "text": "Excel basics for analytics (formulas, references)",
+                  "covered": false
+                },
+                {
+                  "id": "3.2",
+                  "page": 1,
+                  "text": "Building a simple financial or sales model",
+                  "covered": false
+                },
+                {
+                  "id": "3.3",
+                  "page": 1,
+                  "text": "What-if analysis",
+                  "covered": false
+                },
+                {
+                  "id": "3.4",
+                  "page": 1,
+                  "text": "Scenario planning using Excel",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-10",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "4",
+              "title": "Designing A/B Tests and Experiments",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-04-designing-a-b-tests-and-experiments",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Using Excel to calculate mean, median, variance",
+                "Introduction to distributions",
+                "Summarizing data sets with pivot tables",
+                "Interpreting statistical results in a business context"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "4.1",
+                  "page": 1,
+                  "text": "Using Excel to calculate mean, median, variance",
+                  "covered": false
+                },
+                {
+                  "id": "4.2",
+                  "page": 1,
+                  "text": "Introduction to distributions",
+                  "covered": false
+                },
+                {
+                  "id": "4.3",
+                  "page": 1,
+                  "text": "Summarizing data sets with pivot tables",
+                  "covered": false
+                },
+                {
+                  "id": "4.4",
+                  "page": 1,
+                  "text": "Interpreting statistical results in a business context",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-14",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "5",
+              "title": "Single Variable Regressions 1",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-05-single-variable-regressions-1",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Introduction to statistical distributions (normal, binomial, etc.)",
+                "Visualization of distributions",
+                "Business examples of variability (e.g., sales variation)"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "5.1",
+                  "page": 1,
+                  "text": "Introduction to statistical distributions (normal, binomial, etc.)",
+                  "covered": false
+                },
+                {
+                  "id": "5.2",
+                  "page": 1,
+                  "text": "Visualization of distributions",
+                  "covered": false
+                },
+                {
+                  "id": "5.3",
+                  "page": 1,
+                  "text": "Business examples of variability (e.g., sales variation)",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-17",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "6",
+              "title": "Single Variable Regressions 2",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-06-single-variable-regressions-2",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Concepts of hypothesis testing (null/alternative hypothesis, p-value, confidence intervals)",
+                "Performing a basic t-test (conceptually or in Excel)",
+                "Discussing when to use hypothesis tests"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "6.1",
+                  "page": 1,
+                  "text": "Concepts of hypothesis testing (null/alternative hypothesis, p-value, confidence intervals)",
+                  "covered": false
+                },
+                {
+                  "id": "6.2",
+                  "page": 1,
+                  "text": "Performing a basic t-test (conceptually or in Excel)",
+                  "covered": false
+                },
+                {
+                  "id": "6.3",
+                  "page": 1,
+                  "text": "Discussing when to use hypothesis tests",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-21",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "7",
+              "title": "Multivariable Regressions 1",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-07-multivariable-regressions-1",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Principles of experimental design",
+                "Control vs. treatment groups",
+                "Selecting appropriate metrics for A/B tests",
+                "Pitfalls to avoid in experiments"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "7.1",
+                  "page": 1,
+                  "text": "Principles of experimental design",
+                  "covered": false
+                },
+                {
+                  "id": "7.2",
+                  "page": 1,
+                  "text": "Control vs. treatment groups",
+                  "covered": false
+                },
+                {
+                  "id": "7.3",
+                  "page": 1,
+                  "text": "Selecting appropriate metrics for A/B tests",
+                  "covered": false
+                },
+                {
+                  "id": "7.4",
+                  "page": 1,
+                  "text": "Pitfalls to avoid in experiments",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-24",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "8",
+              "title": "Multivariable Regressions 2",
+              "path": "BITSoM-BA-EN-IV-2609/module-01a-foundations-of-business-analytics-and-data-science/lecture-08-multivariable-regressions-2",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Methods to analyze outcome data from experiments",
+                "Calculating lift, statistical significance",
+                "Case discussion of an A/B test (e.g., interpreting results of a website redesign experiment)"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "8.1",
+                  "page": 1,
+                  "text": "Methods to analyze outcome data from experiments",
+                  "covered": false
+                },
+                {
+                  "id": "8.2",
+                  "page": 1,
+                  "text": "Calculating lift, statistical significance",
+                  "covered": false
+                },
+                {
+                  "id": "8.3",
+                  "page": 1,
+                  "text": "Case discussion of an A/B test (e.g., interpreting results of a website redesign experiment)",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-28",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            }
+          ]
+        },
+        {
+          "module_id": "01b",
+          "title": "Data Visualization & Case Studies",
+          "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies",
+          "title_status": "source-aligned",
+          "sessions": [
+            {
+              "source_session": "9",
+              "title": "Introduction to visualization as a tool for business decision making, Visual Elements and Hierarchy",
+              "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies/lecture-09-introduction-to-visualization-as-a-tool-for-business-decision-making-visual-elements-and-hierarchy",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Visual Elements and Hierarchy",
+                "Design Principles and Heuristics",
+                "Choosing the right chart for the right data Case studies - discussion"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "9.1",
+                  "page": 1,
+                  "text": "Visual Elements and Hierarchy",
+                  "covered": false
+                },
+                {
+                  "id": "9.2",
+                  "page": 1,
+                  "text": "Design Principles and Heuristics",
+                  "covered": false
+                },
+                {
+                  "id": "9.3",
+                  "page": 1,
+                  "text": "Choosing the right chart for the right data Case studies - discussion",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-10-31",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Tracker module wording differs from the calendar module sequence. Folder placement follows the full calendar; see SOURCES.md.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "10",
+              "title": "Principles of effective data visualization, Design Principles and Heuristics",
+              "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies/lecture-10-principles-of-effective-data-visualization-design-principles-and-heuristics",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Introduction to tool: Tableau",
+                "Interface and Components",
+                "Data Sources and Connections",
+                "Calculated Fields",
+                "Data Preparation",
+                "Charting with Tableau"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "10.1",
+                  "page": 1,
+                  "text": "Introduction to tool: Tableau",
+                  "covered": false
+                },
+                {
+                  "id": "10.2",
+                  "page": 1,
+                  "text": "Interface and Components",
+                  "covered": false
+                },
+                {
+                  "id": "10.3",
+                  "page": 1,
+                  "text": "Data Sources and Connections",
+                  "covered": false
+                },
+                {
+                  "id": "10.4",
+                  "page": 1,
+                  "text": "Calculated Fields",
+                  "covered": false
+                },
+                {
+                  "id": "10.5",
+                  "page": 1,
+                  "text": "Data Preparation",
+                  "covered": false
+                },
+                {
+                  "id": "10.6",
+                  "page": 1,
+                  "text": "Charting with Tableau",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-04",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "11",
+              "title": "Charting with Tableau",
+              "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies/lecture-11-charting-with-tableau",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Creating dashboards for real-time business monitoring with Tableau",
+                "Layout and Design",
+                "Interactivity using filters, parameters, actions etc",
+                "Visual communication best practices for business reporting",
+                "Ethics in Data Visualization",
+                "Critique and refine visual representations"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "11.1",
+                  "page": 1,
+                  "text": "Creating dashboards for real-time business monitoring with Tableau",
+                  "covered": false
+                },
+                {
+                  "id": "11.2",
+                  "page": 1,
+                  "text": "Layout and Design",
+                  "covered": false
+                },
+                {
+                  "id": "11.3",
+                  "page": 1,
+                  "text": "Interactivity using filters, parameters, actions etc",
+                  "covered": false
+                },
+                {
+                  "id": "11.4",
+                  "page": 1,
+                  "text": "Visual communication best practices for business reporting",
+                  "covered": false
+                },
+                {
+                  "id": "11.5",
+                  "page": 1,
+                  "text": "Ethics in Data Visualization",
+                  "covered": false
+                },
+                {
+                  "id": "11.6",
+                  "page": 1,
+                  "text": "Critique and refine visual representations",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-07",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "12",
+              "title": "Charting with Tableau Contd. – Advanced Charts",
+              "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies/lecture-12-charting-with-tableau-contd-advanced-charts",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Storytelling with data",
+                "Framing business insights for non-technical audiences",
+                "Story structure and delivery",
+                "Wrap-up"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "12.1",
+                  "page": 1,
+                  "text": "Storytelling with data",
+                  "covered": false
+                },
+                {
+                  "id": "12.2",
+                  "page": 1,
+                  "text": "Framing business insights for non-technical audiences",
+                  "covered": false
+                },
+                {
+                  "id": "12.3",
+                  "page": 1,
+                  "text": "Story structure and delivery",
+                  "covered": false
+                },
+                {
+                  "id": "12.4",
+                  "page": 1,
+                  "text": "Wrap-up",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-14",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "curriculum_review_required": true,
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "The supplied tracker title and objective block may be misaligned. Objectives are transcribed under their printed LO IDs; reconcile the title/objective mapping before authoring.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "13",
+              "title": "Creating dashboards for real-time business monitoring",
+              "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies/lecture-13-creating-dashboards-for-real-time-business-monitoring",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Creating dashboards for real-time business monitoring"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "13.1",
+                  "page": 1,
+                  "text": "Creating dashboards for real-time business monitoring",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-18",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  1
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ],
+              "supplemental_learning_objectives": [
+                "Layout and Design",
+                "Interactivity using filters etc.",
+                "Sample Dashboard creation"
+              ],
+              "supplemental_objectives_source": "User-provided objectives for BITSoM session 13; supplements the single printed tracker objective."
+            },
+            {
+              "source_session": "14",
+              "title": "Storytelling with data",
+              "path": "BITSoM-BA-EN-IV-2609/module-01b-data-visualization-and-case-studies/lecture-14-storytelling-with-data",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Storytelling with data"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "14.1",
+                  "page": 2,
+                  "text": "Storytelling with data",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-21",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            }
+          ]
+        },
+        {
+          "module_id": "02",
+          "title": "Data Warehouse for AI",
+          "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai",
+          "title_status": "source-aligned",
+          "sessions": [
+            {
+              "source_session": "15",
+              "title": "Foundation of AI Data Architecture",
+              "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-15-foundation-of-ai-data-architecture",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Introduction to AI data requirements vs traditional data needs",
+                "Overview of structured, semi-structured, and unstructured data in AI contexts",
+                "Data velocity, volume, variety, and veracity considerations for AI",
+                "Introduction to the modern data stack for AI applications"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "15.1",
+                  "page": 2,
+                  "text": "Introduction to AI data requirements vs traditional data needs",
+                  "covered": false
+                },
+                {
+                  "id": "15.2",
+                  "page": 2,
+                  "text": "Overview of structured, semi-structured, and unstructured data in AI contexts",
+                  "covered": false
+                },
+                {
+                  "id": "15.3",
+                  "page": 2,
+                  "text": "Data velocity, volume, variety, and veracity considerations for AI",
+                  "covered": false
+                },
+                {
+                  "id": "15.4",
+                  "page": 2,
+                  "text": "Introduction to the modern data stack for AI applications",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-25",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Tracker module wording differs from the calendar module sequence. Folder placement follows the full calendar; see SOURCES.md.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "16",
+              "title": "Relational Database Management Systems",
+              "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-16-relational-database-management-systems",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "When to use relational databases for AI applications",
+                "MySQL optimization for AI workloads and analytics",
+                "Database design patterns for AI training data and features",
+                "Indexing strategies for AI query performance",
+                "Introduction to data warehousing concepts for AI workloads",
+                "OLAP vs OLTP considerations for AI system"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "16.1",
+                  "page": 2,
+                  "text": "When to use relational databases for AI applications",
+                  "covered": false
+                },
+                {
+                  "id": "16.2",
+                  "page": 2,
+                  "text": "MySQL optimization for AI workloads and analytics",
+                  "covered": false
+                },
+                {
+                  "id": "16.3",
+                  "page": 2,
+                  "text": "Database design patterns for AI training data and features",
+                  "covered": false
+                },
+                {
+                  "id": "16.4",
+                  "page": 2,
+                  "text": "Indexing strategies for AI query performance",
+                  "covered": false
+                },
+                {
+                  "id": "16.5",
+                  "page": 2,
+                  "text": "Introduction to data warehousing concepts for AI workloads",
+                  "covered": false
+                },
+                {
+                  "id": "16.6",
+                  "page": 2,
+                  "text": "OLAP vs OLTP considerations for AI system",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-11-28",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "17",
+              "title": "NoSQL Databases",
+              "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-17-nosql-databases",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Document databases for complex, nested AI data structures",
+                "MongoDB for AI training data and model metadata storage",
+                "Key-value stores for high-performance AI caching (theoretical)",
+                "Graph databases for relationship-driven AI applications (theoretical)",
+                "Choosing between NoSQL options based on AI use case requirements"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "17.1",
+                  "page": 2,
+                  "text": "Document databases for complex, nested AI data structures",
+                  "covered": false
+                },
+                {
+                  "id": "17.2",
+                  "page": 2,
+                  "text": "MongoDB for AI training data and model metadata storage",
+                  "covered": false
+                },
+                {
+                  "id": "17.3",
+                  "page": 2,
+                  "text": "Key-value stores for high-performance AI caching (theoretical)",
+                  "covered": false
+                },
+                {
+                  "id": "17.4",
+                  "page": 2,
+                  "text": "Graph databases for relationship-driven AI applications (theoretical)",
+                  "covered": false
+                },
+                {
+                  "id": "17.5",
+                  "page": 2,
+                  "text": "Choosing between NoSQL options based on AI use case requirements",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-02",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "18",
+              "title": "Data Warehouses",
+              "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-18-data-warehouses",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Data warehouse architecture and design principles for AI",
+                "Dimensional modeling: facts, dimensions, and star/snowflake schemas",
+                "ETL/ELT processes for AI data preparation",
+                "OLAP operations and analytical processing for AI insights",
+                "Data warehouse vs data lake vs database trade-offs for AI",
+                "Modern cloud data warehouses: Snowflake, BigQuery, Redshift (theoretical)"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "18.1",
+                  "page": 2,
+                  "text": "Data warehouse architecture and design principles for AI",
+                  "covered": false
+                },
+                {
+                  "id": "18.2",
+                  "page": 2,
+                  "text": "Dimensional modeling: facts, dimensions, and star/snowflake schemas",
+                  "covered": false
+                },
+                {
+                  "id": "18.3",
+                  "page": 2,
+                  "text": "ETL/ELT processes for AI data preparation",
+                  "covered": false
+                },
+                {
+                  "id": "18.4",
+                  "page": 2,
+                  "text": "OLAP operations and analytical processing for AI insights",
+                  "covered": false
+                },
+                {
+                  "id": "18.5",
+                  "page": 2,
+                  "text": "Data warehouse vs data lake vs database trade-offs for AI",
+                  "covered": false
+                },
+                {
+                  "id": "18.6",
+                  "page": 2,
+                  "text": "Modern cloud data warehouses: Snowflake, BigQuery, Redshift (theoretical)",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-05",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "19",
+              "title": "Vector Databases and Embedding Storage",
+              "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-19-vector-databases-and-embedding-storage",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Introduction to vector embeddings and their role in modern AI",
+                "Vector similarity search and nearest neighbor algorithms",
+                "Implementing RAG (Retrieval Augmented Generation) architectures",
+                "Comparing vector databases: Pinecone, Weaviate, Chroma, and Qdrant",
+                "Storage and indexing strategies for high-dimensional vectors"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "19.1",
+                  "page": 2,
+                  "text": "Introduction to vector embeddings and their role in modern AI",
+                  "covered": false
+                },
+                {
+                  "id": "19.2",
+                  "page": 2,
+                  "text": "Vector similarity search and nearest neighbor algorithms",
+                  "covered": false
+                },
+                {
+                  "id": "19.3",
+                  "page": 2,
+                  "text": "Implementing RAG (Retrieval Augmented Generation) architectures",
+                  "covered": false
+                },
+                {
+                  "id": "19.4",
+                  "page": 2,
+                  "text": "Comparing vector databases: Pinecone, Weaviate, Chroma, and Qdrant",
+                  "covered": false
+                },
+                {
+                  "id": "19.5",
+                  "page": 2,
+                  "text": "Storage and indexing strategies for high-dimensional vectors",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-09",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "20",
+              "title": "Data Lakes",
+              "path": "BITSoM-BA-EN-IV-2609/module-02-data-warehouse-for-ai/lecture-20-data-lakes",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Data lake architecture and organization for AI",
+                "Handling multimedia data: images, audio, video for AI processing",
+                "Data cataloging and metadata management in data lakes",
+                "Cost optimization strategies for large-scale AI data storage",
+                "File formats and storage optimization for AI workloads"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "20.1",
+                  "page": 2,
+                  "text": "Data lake architecture and organization for AI",
+                  "covered": false
+                },
+                {
+                  "id": "20.2",
+                  "page": 2,
+                  "text": "Handling multimedia data: images, audio, video for AI processing",
+                  "covered": false
+                },
+                {
+                  "id": "20.3",
+                  "page": 2,
+                  "text": "Data cataloging and metadata management in data lakes",
+                  "covered": false
+                },
+                {
+                  "id": "20.4",
+                  "page": 2,
+                  "text": "Cost optimization strategies for large-scale AI data storage",
+                  "covered": false
+                },
+                {
+                  "id": "20.5",
+                  "page": 2,
+                  "text": "File formats and storage optimization for AI workloads",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-12",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            }
+          ]
+        },
+        {
+          "module_id": "03",
+          "title": "Python Crash Course for GenAI",
+          "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai",
+          "title_status": "source-aligned",
+          "sessions": [
+            {
+              "source_session": "21",
+              "title": "Introduction to Python: Syntax, Strings, and Control Flow",
+              "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-21-introduction-to-python-syntax-strings-and-control-flow",
+              "status": "partial",
+              "pre_read_status": "ready",
+              "lecture_script_status": "needs_verification",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Introduction to Python programming (using presentation)",
+                "Setting up the environment and IDE workflow",
+                "Basic syntax, variables, and data types (numbers, strings)",
+                "String operations: slicing, transformation, cleaning, searching, and formatting",
+                "Introduction to Lists"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "21.1",
+                  "page": 2,
+                  "text": "Introduction to Python programming (using presentation)",
+                  "covered": false
+                },
+                {
+                  "id": "21.2",
+                  "page": 2,
+                  "text": "Setting up the environment and IDE workflow",
+                  "covered": false
+                },
+                {
+                  "id": "21.3",
+                  "page": 2,
+                  "text": "Basic syntax, variables, and data types (numbers, strings)",
+                  "covered": false
+                },
+                {
+                  "id": "21.4",
+                  "page": 2,
+                  "text": "String operations: slicing, transformation, cleaning, searching, and formatting",
+                  "covered": false
+                },
+                {
+                  "id": "21.5",
+                  "page": 2,
+                  "text": "Introduction to Lists",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-16",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Tracker module wording differs from the calendar module sequence. Folder placement follows the full calendar; see SOURCES.md.",
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "22",
+              "title": "Control Flow and Data Structures",
+              "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-22-control-flow-and-data-structures",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Boolean expressions and conditional logic (if, elif, else)",
+                "Loops and iteration: for loops, while loops, range(), and enumerate",
+                "Control flow with break and continue",
+                "Deep dive into Lists: mutability, slicing, and essential list methods"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "22.1",
+                  "page": 2,
+                  "text": "Boolean expressions and conditional logic (if, elif, else)",
+                  "covered": false
+                },
+                {
+                  "id": "22.2",
+                  "page": 2,
+                  "text": "Loops and iteration: for loops, while loops, range(), and enumerate",
+                  "covered": false
+                },
+                {
+                  "id": "22.3",
+                  "page": 2,
+                  "text": "Control flow with break and continue",
+                  "covered": false
+                },
+                {
+                  "id": "22.4",
+                  "page": 2,
+                  "text": "Deep dive into Lists: mutability, slicing, and essential list methods",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-19",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "23",
+              "title": "Advanced Data Structures and Error Handling",
+              "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-23-advanced-data-structures-and-error-handling",
+              "status": "ready",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Advanced List operations (sorting, copying)",
+                "Dictionaries: creation, accessing values, methods, nested dictionaries, and merging",
+                "Error Handling & Exception Management: try, except, finally blocks, and raising custom errors"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "23.1",
+                  "page": 2,
+                  "text": "Advanced List operations (sorting, copying)",
+                  "covered": false
+                },
+                {
+                  "id": "23.2",
+                  "page": 2,
+                  "text": "Dictionaries: creation, accessing values, methods, nested dictionaries, and merging",
+                  "covered": false
+                },
+                {
+                  "id": "23.3",
+                  "page": 2,
+                  "text": "Error Handling & Exception Management: try, except, finally blocks, and raising custom errors",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-23",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "24",
+              "title": "Modular Programming, File I/O, and API Integration",
+              "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-24-modular-programming-file-i-o-and-api-integration",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Modular programming with Functions and imports",
+                "File Handling: reading and writing text files using pathlib",
+                "API Integration: sending HTTP requests (GET, POST) and handling JSON responses using the requests library"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "24.1",
+                  "page": 2,
+                  "text": "Modular programming with Functions and imports",
+                  "covered": false
+                },
+                {
+                  "id": "24.2",
+                  "page": 2,
+                  "text": "File Handling: reading and writing text files using pathlib",
+                  "covered": false
+                },
+                {
+                  "id": "24.3",
+                  "page": 3,
+                  "text": "API Integration: sending HTTP requests (GET, POST) and handling JSON responses using the requests library",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-26",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  2,
+                  3
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "25",
+              "title": "Introduction to Data Science: NumPy and Pandas",
+              "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-25-introduction-to-data-science-numpy-and-pandas",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Introduction to NumPy: mental model (shapes, vectorization, broadcasting), array creation, indexing, and aggregation",
+                "Pandas for tabular data: understanding DataFrame and Series, selecting data (loc), filtering, and data assignment"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "25.1",
+                  "page": 3,
+                  "text": "Introduction to NumPy: mental model (shapes, vectorization, broadcasting), array creation, indexing, and aggregation",
+                  "covered": false
+                },
+                {
+                  "id": "25.2",
+                  "page": 3,
+                  "text": "Pandas for tabular data: understanding DataFrame and Series, selecting data (loc), filtering, and data assignment",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2026-12-30",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  3
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "26",
+              "title": "Machine Learning with Scikit-Learn and Visualization",
+              "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-26-machine-learning-with-scikit-learn-and-visualization",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "Machine Learning with Scikit-Learn: Estimator API workflow, train/test splitting, preprocessing (StandardScaler, OneHotEncoder), building pipelines, and training models (Linear/Logistic Regression)",
+                "Data Visualization using Matplotlib (Figure/Axes model) and Seaborn"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "26.1",
+                  "page": 3,
+                  "text": "Machine Learning with Scikit-Learn: Estimator API workflow, train/test splitting, preprocessing (StandardScaler, OneHotEncoder), building pipelines, and training models (Linear/Logistic Regression)",
+                  "covered": false
+                },
+                {
+                  "id": "26.2",
+                  "page": 3,
+                  "text": "Data Visualization using Matplotlib (Figure/Axes model) and Seaborn",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2027-01-02",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  3
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            }
+          ]
+        },
+        {
+          "module_id": "04a",
+          "title": "Machine Learning Concepts",
+          "path": "BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts",
+          "title_status": "source-aligned",
+          "sessions": [
+            {
+              "source_session": "27",
+              "title": "Introduction to Machine Learning",
+              "path": "BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-27-introduction-to-machine-learning",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "This lecture covers the core concepts of Machine Learning",
+                "It introduces the main types of learning: supervised learning (regression and classification), unsupervised learning (clustering), and reinforcement learning at a high level",
+                "Key terminologies such as features, labels, datasets, training and testing sets, and models are discussed",
+                "The lecture also helps students visualize how a model learns patterns from data and generalizes to unseen examples"
+              ],
+              "source_learning_objectives": [
+                {
+                  "id": "27.1",
+                  "page": 3,
+                  "text": "This lecture covers the core concepts of Machine Learning",
+                  "covered": false
+                },
+                {
+                  "id": "27.2",
+                  "page": 3,
+                  "text": "It introduces the main types of learning: supervised learning (regression and classification), unsupervised learning (clustering), and reinforcement learning at a high level",
+                  "covered": false
+                },
+                {
+                  "id": "27.3",
+                  "page": 3,
+                  "text": "Key terminologies such as features, labels, datasets, training and testing sets, and models are discussed",
+                  "covered": false
+                },
+                {
+                  "id": "27.4",
+                  "page": 3,
+                  "text": "The lecture also helps students visualize how a model learns patterns from data and generalizes to unseen examples",
+                  "covered": false
+                }
+              ],
+              "scheduled_date": "2027-01-06",
+              "source": {
+                "document": "BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf",
+                "pages": [
+                  3
+                ]
+              },
+              "topics": [],
+              "duration_minutes": 90,
+              "duration_source": {
+                "document": "Business Analytics_BATCH 4_Calendar_Sept2026.xlsx - Calendar.pdf",
+                "pages": []
+              },
+              "authoring_notes": [
+                "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+              ]
+            },
+            {
+              "source_session": "28",
+              "title": "Supervised Learning & Algorithms",
+              "path": "BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-28-supervised-learning-and-algorithms",
+              "status": "scaffold",
+              "pre_read_status": "scaffold",
+              "lecture_script_status": "scaffold",
+              "delivery_status": "unknown",
+              "learning_objectives": [
+                "This lecture dives deeper into supervised learning techniques",
+                "It explains regression methods such as Linear Regression for predicting continuous values and classification methods such as Logistic Regression and Decision Trees for assigning categories",
                 "The concepts of underfitting, overfitting, and the bias–variance tradeoff are introduced, along with visual demonstrations of model learning",
                 "The lecture also covers evaluation metrics, including Mean Squared Error (MSE) and R-squared for regression, and accuracy, confusion matrix, precision, recall, and F1-score for classification",
                 "Emphasis is placed on choosing appropriate metrics and the importance of proper model evaluation"

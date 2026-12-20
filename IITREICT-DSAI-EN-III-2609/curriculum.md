@@ -500,7 +500,7 @@ Exploratory Data Analysis; Data Storytelling; Narrative
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 2
 - Scheduled date: 2026-12-21; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 
@@ -517,7 +517,7 @@ Transformations; Scaling; Logs; Vectors; Similarity
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 2
 - Scheduled date: 2026-12-23; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 

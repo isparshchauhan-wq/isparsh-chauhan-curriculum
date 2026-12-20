@@ -1,0 +1,246 @@
+{
+  "week_start": "2026-12-19",
+  "week_end": "2026-12-25",
+  "batch": "IITREICT-DSAI-EN-III-2609",
+  "branch": "curriculum/2026-12-19/iitreict-dsai-en-iii-2609",
+  "tasks": [
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/04/15.1/pre-read",
+      "batch": "IITREICT-DSAI-EN-III-2609",
+      "module_id": "04",
+      "session": "15.1",
+      "title": "Math Foundations for Data Science",
+      "date": "2026-12-21",
+      "artifact": "pre-read",
+      "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the requested path, title, five topics, four objectives, 120-minute duration, and 2026-12-21 date. The draft covers transformations, vector intuition, similarity, and their use in later work. No session-specific conflict was found in SOURCES.md."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "The walking-route scenario is consistent and distinct from the prior scenarios reported by the checker. The draft uses beginner-oriented questions, provides no puzzle answers, and omits setup and announcements."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "No executable code examples or calculated quiz answers appear in the pre-read, so execution and numerical answer checks are not applicable."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Coordinator confirmed Mermaid rendered in local VS Code Markdown Preview, with diagram labels present."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "VS Code Mermaid extension rendered the preview in Restricted Mode. No executable lesson snippets or chart assets are required."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "Repository structural checker passed during the Terra High verification run."
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/04/15.1/lecture-script",
+      "batch": "IITREICT-DSAI-EN-III-2609",
+      "module_id": "04",
+      "session": "15.1",
+      "title": "Math Foundations for Data Science",
+      "date": "2026-12-21",
+      "artifact": "lecture-script",
+      "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The curriculum context identifies session 15.1, the supplied path, five topics, four objectives and 120 minutes. The agenda includes each objective verbatim once; no prior delivery is claimed."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the four-topic flow, examples, extensions, closing and pacing. Corrected the profile count and clarified the opening poll; added a count transformation example."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed with Python math: scaled values 0.375, 0.75 and 0.5; magnitudes 5, 10 and 5; cosine similarities 1 and 0.96; exp(log(4))-1 equals 3. Reviewed domain and zero-vector conditions."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The script has no executable code examples; this is a conceptual mathematics lecture. The independent arithmetic check used Python."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Recomputed all four answers: A, B, C and D. Each quiz includes explanations for all four options."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Coordinator confirmed Mermaid rendered in local VS Code Markdown Preview, with diagram labels present."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "VS Code Mermaid extension rendered the preview in Restricted Mode. No executable lesson snippets or chart assets are required."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "Independent reviewer checked content and pacing; coordinator confirmed the lesson opened and its flow rendered in local VS Code Markdown Preview."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "Repository structural checker passed during the Terra High verification run."
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/04/15.2/pre-read",
+      "batch": "IITREICT-DSAI-EN-III-2609",
+      "module_id": "04",
+      "session": "15.2",
+      "title": "Probability and Distributions",
+      "date": "2026-12-23",
+      "artifact": "pre-read",
+      "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver matched the indexed path, title, three topics, four objectives, 23 December 2026 date and 120-minute duration. The outcome bullets cover all four objectives."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the beginner language, scenario, unanswered prompts and setup omission. The structural checker passed with no findings and reported 392 body words. The log gives rain on 2 of 3 days and on both cloudy days; the document leaves those answers to students. No quiz applies to this pre-read."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "No executable code examples or external datasets are present, so execution is not applicable."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Coordinator confirmed Mermaid rendered in local VS Code Markdown Preview, with diagram labels present."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "VS Code Mermaid extension rendered the preview in Restricted Mode. No executable lesson snippets or chart assets are required."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "Repository structural checker passed during the Terra High verification run."
+        }
+      ]
+    },
+    {
+      "id": "IITREICT-DSAI-EN-III-2609/04/15.2/lecture-script",
+      "batch": "IITREICT-DSAI-EN-III-2609",
+      "module_id": "04",
+      "session": "15.2",
+      "title": "Probability and Distributions",
+      "date": "2026-12-23",
+      "artifact": "lecture-script",
+      "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "Curriculum context confirms the indexed path, title, date, three topics, four verbatim objectives, and 120-minute duration. Added a separate real-data example using the published Iris dataset summary: https://lmacakova.github.io/notebooks/iris_analysis.html."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the four-topic sequence, worked examples, closing, pacing, and four quizzes. The real-data example distinguishes the observed sample from the wider population."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed the fractions, conditional probabilities, binomial probabilities, and calibration example with Python; results match the script. Checked the Iris counts and quartiles against the cited summary."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The lecture is conceptual and contains no executable code blocks. The structural checker reports that this is acceptable for a no-code session."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Recomputed all four answers: A, B, C, and D respectively; each option has an explanation."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Coordinator confirmed Mermaid rendered in local VS Code Markdown Preview, with diagram labels present."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "VS Code Mermaid extension rendered the preview in Restricted Mode. No executable lesson snippets or chart assets are required."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "Independent reviewer checked content and pacing; coordinator confirmed the lesson opened and its flow rendered in local VS Code Markdown Preview."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "Repository structural checker passed during the Terra High verification run."
+        }
+      ]
+    }
+  ]
+}

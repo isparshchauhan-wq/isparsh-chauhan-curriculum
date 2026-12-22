@@ -1107,7 +1107,7 @@
               "source_session": "16.3",
               "title": "Data Splitting and Validation Protocols",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.3-data-splitting-and-validation-protocols",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Data Splitting and Validation Protocols",
               "learning_objectives": [
                 "Split data into training and test sets and explain why the split exists",
@@ -1130,15 +1130,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "17.1",
               "title": "Integrated Data Preparation Workshop",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Integrated Data Preparation Workshop",
               "learning_objectives": [
                 "Run a full preparation workflow on a raw dataset: clean, engineer, scale, split",
@@ -1160,8 +1160,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             }
           ]
@@ -2922,7 +2922,7 @@
               "source_session": "16.1",
               "title": "Sampling and Estimation",
               "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.1-sampling-and-estimation",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Sampling and Estimation",
               "learning_objectives": [
                 "Explain why samples can mislead and how uncertainty arises",
@@ -2945,15 +2945,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "16.2",
               "title": "Hypothesis Testing, A/B Testing, and Correlation vs Causation",
               "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.2-hypothesis-testing-a-b-testing-and-correlation-vs-causation",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Hypothesis Testing, A/B Testing, and Correlation vs Causation",
               "learning_objectives": [
                 "Frame a hypothesis test: null, alternative, and what a p-value means",
@@ -2975,8 +2975,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             }
           ]

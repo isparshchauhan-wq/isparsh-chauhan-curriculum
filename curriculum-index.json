@@ -1107,7 +1107,7 @@
               "source_session": "16.3",
               "title": "Data Splitting and Validation Protocols",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.3-data-splitting-and-validation-protocols",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Data Splitting and Validation Protocols",
               "learning_objectives": [
                 "Split data into training and test sets and explain why the split exists",
@@ -1130,15 +1130,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "17.1",
               "title": "Integrated Data Preparation Workshop",
               "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Integrated Data Preparation Workshop",
               "learning_objectives": [
                 "Run a full preparation workflow on a raw dataset: clean, engineer, scale, split",
@@ -1160,8 +1160,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             }
           ]

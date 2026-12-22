@@ -1,0 +1,488 @@
+{
+  "week_start": "2026-12-26",
+  "week_end": "2027-01-01",
+  "batch": "IITREICT-AIML-EN-II-2608",
+  "branch": "curriculum/2026-12-26/iitreict-aiml-en-ii-2608",
+  "tasks": [
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/16.3/pre-read",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Statistical Thinking; Data Preparation; and ML Workflow",
+      "module_id": "05",
+      "session": "16.3",
+      "title": "Data Splitting and Validation Protocols",
+      "date": "2026-12-26",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.3-data-splitting-and-validation-protocols",
+      "objectives": [
+        "Split data into training and test sets and explain why the split exists",
+        "Use a validation set or holdout to guide modelling decisions",
+        "Recognise overfitting as the reason validation protocols exist",
+        "Apply train-test discipline consistently across the projects ahead"
+      ],
+      "topics": [
+        "Train-Test Split",
+        "Validation",
+        "Holdout",
+        "Overfitting"
+      ],
+      "authoring_notes": [],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver matched the requested path, title, four topics, four objectives, date and 120-minute duration. The draft covers all four objectives; no session-specific conflict was found in SOURCES.md."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the draft for beginner readability, unanswered questions and objective coverage. Replaced the bakery supply scenario because it resembled an existing café supply scenario. The pond example is distinct from the scenarios returned by the checker."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "No executable code examples, calculations or quizzes are present in this pre-read. The isolated Python runtime probe succeeded."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact-source Mermaid blocks rendered visibly in local VS Code Markdown Preview; nodes, arrows and labels inspected without clipping. BITSoM24 rerendered after changing preview order."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "No executable or image dependencies; local VS Code Mermaid preview succeeded."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "ule-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.2-feature-scaling-and-normalization/pre-read.md\",\n      \"scenario\": \"Compare homes by size and travel time.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.1-the-machine-learning-workflow/pre-read.md\",\n      \"scenario\": \"A campsite plans for booking cancellations.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.2-master-class-vectors-and-linear-algebra-the-mathematics-of-space-and-direction/pre-read.md\",\n      \"scenario\": \"Plan a drone's movement across a park and upward.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "Owner review required before merge; LMS publication and instructor distribution are separate handoffs."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:25:53.087756+00:00",
+          "state": "completed",
+          "seconds": 59.2
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:26:52.815879+00:00",
+          "state": "completed",
+          "seconds": 59.6
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "a75985c21cd2b5c6c1a554bff002f5a70a01c998",
+      "branch": "curriculum/2026-12-26/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "8d92118fe8dd1eea06c20c5285c0682755aa84fe",
+      "create_checkpoint": "22cbdb4cddbe10a7f46093509f7e90d6c4265d27",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "ule-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.2-feature-scaling-and-normalization/pre-read.md\",\n      \"scenario\": \"Compare homes by size and travel time.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.1-the-machine-learning-workflow/pre-read.md\",\n      \"scenario\": \"A campsite plans for booking cancellations.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.2-master-class-vectors-and-linear-algebra-the-mathematics-of-space-and-direction/pre-read.md\",\n      \"scenario\": \"Plan a drone's movement across a park and upward.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "8cc5dfd7fbbcc2868d3f4906dab81829ca493822",
+      "verification_notes": "Independent Terra High review and local VS Code visual and terminal verification completed. Structural checker passed; 22/22 Python outputs matched across the week.",
+      "finished": true,
+      "included": true
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/16.3/lecture-script",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Statistical Thinking; Data Preparation; and ML Workflow",
+      "module_id": "05",
+      "session": "16.3",
+      "title": "Data Splitting and Validation Protocols",
+      "date": "2026-12-26",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.3-data-splitting-and-validation-protocols",
+      "objectives": [
+        "Split data into training and test sets and explain why the split exists",
+        "Use a validation set or holdout to guide modelling decisions",
+        "Recognise overfitting as the reason validation protocols exist",
+        "Apply train-test discipline consistently across the projects ahead"
+      ],
+      "topics": [
+        "Train-Test Split",
+        "Validation",
+        "Holdout",
+        "Overfitting"
+      ],
+      "authoring_notes": [],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The curriculum context confirms session 16.3, its indexed path, four topics, four verbatim agenda objectives, date, and 120-minute duration. No earlier delivery is asserted."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "The lecture follows one scenario through four topics and quizzes, with a closing answer and no announcements. The agenda allocates 25 + 30 + 30 + 25 + 10 = 120 minutes."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed the split as 60 training, 20 validation and 20 test orders. Candidate accuracies are 0.90/0.80 and 1.00/0.65; their respective gaps are 0.10 and 0.35."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "Not applicable: this is a conceptual paper exercise with no executable examples. The checker warning about no code blocks requires no repair."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Independently checked all four answers and explanations: A, B, C and D respectively."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact-source Mermaid blocks rendered visibly in local VS Code Markdown Preview; nodes, arrows and labels inspected without clipping. BITSoM24 rerendered after changing preview order."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "No executable or image dependencies; local VS Code Mermaid preview succeeded."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "Local VS Code Mermaid preview inspected with independent curriculum, quiz, pedagogy and structural review."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.3-data-splitting-and-validation-protocols/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "Owner review required before merge; LMS publication and instructor distribution are separate handoffs."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:26:00.317217+00:00",
+          "state": "completed",
+          "seconds": 105.3
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:27:46.061267+00:00",
+          "state": "completed",
+          "seconds": 37.6
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "e36dac82629f9150e3263514313cb20a24120ffd",
+      "branch": "curriculum/2026-12-26/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "8d92118fe8dd1eea06c20c5285c0682755aa84fe",
+      "create_checkpoint": "b4dfafa6e915b4994d5238c4b61c1e2609463231",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.3-data-splitting-and-validation-protocols/lecture-script.md)"
+      },
+      "verify_checkpoint": "b4dfafa6e915b4994d5238c4b61c1e2609463231",
+      "verification_notes": "Independent Terra High review and local VS Code visual and terminal verification completed. Structural checker passed; 22/22 Python outputs matched across the week.",
+      "finished": true,
+      "included": true
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/17.1/pre-read",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Statistical Thinking; Data Preparation; and ML Workflow",
+      "module_id": "05",
+      "session": "17.1",
+      "title": "Integrated Data Preparation Workshop",
+      "date": "2026-12-27",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop",
+      "objectives": [
+        "Run a full preparation workflow on a raw dataset: clean, engineer, scale, split",
+        "Make and defend preparation decisions on real, messy data",
+        "Produce a model-ready dataset with a documented preparation log",
+        "Review a peer's preparation choices and give structured feedback"
+      ],
+      "topics": [
+        "Data Preparation Workshop",
+        "Applied Practice",
+        "Model-Ready Data"
+      ],
+      "authoring_notes": [],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the indexed path, title, three topics, four objectives, date and 120-minute duration. The four outcome bullets cover the objectives; SOURCES.md identifies no conflict for this session."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the beginner-facing questions, hints and scenario. Changed the food-planning scenario to library borrowing records to distinguish it from an earlier café scenario. The questions leave answers open. The final structural checker passed with no findings and reported 399 body words."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The pre-read contains no executable code examples, calculations or quizzes requiring execution."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact-source Mermaid blocks rendered visibly in local VS Code Markdown Preview; nodes, arrows and labels inspected without clipping. BITSoM24 rerendered after changing preview order."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "No executable or image dependencies; local VS Code Mermaid preview succeeded."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "ule-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.2-feature-scaling-and-normalization/pre-read.md\",\n      \"scenario\": \"Compare homes by size and travel time.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.1-the-machine-learning-workflow/pre-read.md\",\n      \"scenario\": \"A campsite plans for booking cancellations.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.2-master-class-vectors-and-linear-algebra-the-mathematics-of-space-and-direction/pre-read.md\",\n      \"scenario\": \"Plan a drone's movement across a park and upward.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "Owner review required before merge; LMS publication and instructor distribution are separate handoffs."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:26:45.029844+00:00",
+          "state": "completed",
+          "seconds": 63.8
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:27:49.304805+00:00",
+          "state": "completed",
+          "seconds": 53.6
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "b25bafd7cf70991bfa77de736ef46238430ff26e",
+      "branch": "curriculum/2026-12-26/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "8d92118fe8dd1eea06c20c5285c0682755aa84fe",
+      "create_checkpoint": "d292c426b0f8cace9e0878b76eb30fab35f7fb90",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "ule-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-15.2-feature-scaling-and-normalization/pre-read.md\",\n      \"scenario\": \"Compare homes by size and travel time.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.1-the-machine-learning-workflow/pre-read.md\",\n      \"scenario\": \"A campsite plans for booking cancellations.\"\n    },\n    {\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-16.2-master-class-vectors-and-linear-algebra-the-mathematics-of-space-and-direction/pre-read.md\",\n      \"scenario\": \"Plan a drone's movement across a park and upward.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "abba6a7318669deb8388ce36b80edda2851fd8e1",
+      "verification_notes": "Independent Terra High review and local VS Code visual and terminal verification completed. Structural checker passed; 22/22 Python outputs matched across the week.",
+      "finished": true,
+      "included": true
+    },
+    {
+      "id": "IITREICT-AIML-EN-II-2608/05/17.1/lecture-script",
+      "batch": "IITREICT-AIML-EN-II-2608",
+      "module": "Statistical Thinking; Data Preparation; and ML Workflow",
+      "module_id": "05",
+      "session": "17.1",
+      "title": "Integrated Data Preparation Workshop",
+      "date": "2026-12-27",
+      "minutes": 120,
+      "path": "IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop",
+      "objectives": [
+        "Run a full preparation workflow on a raw dataset: clean, engineer, scale, split",
+        "Make and defend preparation decisions on real, messy data",
+        "Produce a model-ready dataset with a documented preparation log",
+        "Review a peer's preparation choices and give structured feedback"
+      ],
+      "topics": [
+        "Data Preparation Workshop",
+        "Applied Practice",
+        "Model-Ready Data"
+      ],
+      "authoring_notes": [],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "curriculum_context.py confirmed the indexed session, path, topics, four exact objectives, and 120-minute duration. check_script.py passed with 0 failures and 0 warnings."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "The lesson follows one order-preparation scenario through four timed topics and a peer-review exercise. The agenda totals 120 minutes. The dataset is invented for teaching; the mentor should supplement it with real messy data when available."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "The scaling formula is consistent with StandardScaler. Executed results confirm 120 cleaned rows, a 90/30 split, and a training basket median of 699."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "Four AIML workshop Python blocks ran in local VS Code Terminal with exact stdout match; full week 22/22 verified."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Reviewed all four questions and explanations: the supported answers are A, B, C, and D respectively."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "Exact-source Mermaid blocks rendered visibly in local VS Code Markdown Preview; nodes, arrows and labels inspected without clipping. BITSoM24 rerendered after changing preview order."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Python dependencies imported and four referenced charts resolved against source paths and visually inspected in VS Code."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "Local VS Code diagram/chart preview inspected, exact-output terminal replay passed, relative chart paths resolve. AIML workshop charts 1,2,4 received x-axis labels and were re-previewed."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "PASS: 0 fail, 0 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "Owner review required before merge; LMS publication and instructor distribution are separate handoffs.",
+        "Keep Markdown, data/ and images/ together; execute examples in order in an isolated environment."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:27:07.528356+00:00",
+          "state": "blocked",
+          "seconds": 39.8
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:31:32.459727+00:00",
+          "state": "completed",
+          "seconds": 154.2
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-22T07:34:07.355021+00:00",
+          "state": "completed",
+          "seconds": 90.3
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "294ddac0b12a74211b903ad4f6f5076f120b7a11",
+      "branch": "curriculum/2026-12-26/iitreict-aiml-en-ii-2608",
+      "revision": 0,
+      "base": "8d92118fe8dd1eea06c20c5285c0682755aa84fe",
+      "finished": true,
+      "create_checkpoint": "be330b13034e3e64da103adb3914be31e6ed9088",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "PASS: 0 fail, 0 warn  (IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop/lecture-script.md)"
+      },
+      "verify_checkpoint": "f8b473578d3e6d8ec543f1f37a14aa94c959c4d0",
+      "verification_notes": "Independent Terra High review and local VS Code visual and terminal verification completed. Structural checker passed; 22/22 Python outputs matched across the week.",
+      "included": true
+    }
+  ]
+}

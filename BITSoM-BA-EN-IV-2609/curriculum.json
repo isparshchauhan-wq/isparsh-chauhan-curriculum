@@ -1386,8 +1386,8 @@
           "source_session": "24",
           "title": "Modular Programming, File I/O, and API Integration",
           "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-24-modular-programming-file-i-o-and-api-integration",
-          "status": "scaffold",
-          "pre_read_status": "scaffold",
+          "status": "partial",
+          "pre_read_status": "needs_verification",
           "lecture_script_status": "scaffold",
           "delivery_status": "unknown",
           "learning_objectives": [

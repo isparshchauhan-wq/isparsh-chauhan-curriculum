@@ -534,7 +534,7 @@ Probability; Conditional Probability; Distributions
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 3
 - Scheduled date: 2026-12-28; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 
@@ -551,7 +551,7 @@ Sampling; Estimation; Reliability; Uncertainty
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 3
 - Scheduled date: 2026-12-30; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 

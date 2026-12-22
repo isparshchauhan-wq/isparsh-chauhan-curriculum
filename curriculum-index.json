@@ -2922,7 +2922,7 @@
               "source_session": "16.1",
               "title": "Sampling and Estimation",
               "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.1-sampling-and-estimation",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Sampling and Estimation",
               "learning_objectives": [
                 "Explain why samples can mislead and how uncertainty arises",
@@ -2945,15 +2945,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "16.2",
               "title": "Hypothesis Testing, A/B Testing, and Correlation vs Causation",
               "path": "IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.2-hypothesis-testing-a-b-testing-and-correlation-vs-causation",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Hypothesis Testing, A/B Testing, and Correlation vs Causation",
               "learning_objectives": [
                 "Frame a hypothesis test: null, alternative, and what a p-value means",
@@ -2975,8 +2975,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             }
           ]

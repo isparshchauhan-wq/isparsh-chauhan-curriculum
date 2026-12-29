@@ -457,7 +457,7 @@ Source-aligned objectives and schedule metadata. This is an authoring reference;
 
 - Source: `BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf`, page(s) 3
 - Scheduled date: 2027-01-02; duration: 90 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 
@@ -474,7 +474,7 @@ Source-aligned objectives and schedule metadata. This is an authoring reference;
 
 - Source: `BITSoM-BA-EN-IV-2609_LO_Tracker.xlsx - LO Tracker(1).pdf`, page(s) 3
 - Scheduled date: 2027-01-06; duration: 90 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 

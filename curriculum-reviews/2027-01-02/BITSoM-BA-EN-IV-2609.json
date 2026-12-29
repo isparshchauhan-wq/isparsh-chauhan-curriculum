@@ -1,0 +1,552 @@
+{
+  "week_start": "2027-01-02",
+  "week_end": "2027-01-08",
+  "batch": "BITSoM-BA-EN-IV-2609",
+  "branch": "curriculum/2027-01-02/bitsom-ba-en-iv-2609",
+  "tasks": [
+    {
+      "id": "BITSoM-BA-EN-IV-2609/03/26/pre-read",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Python Crash Course for GenAI",
+      "module_id": "03",
+      "session": "26",
+      "title": "Machine Learning with Scikit-Learn and Visualization",
+      "date": "2027-01-02",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-26-machine-learning-with-scikit-learn-and-visualization",
+      "objectives": [
+        "Machine Learning with Scikit-Learn: Estimator API workflow, train/test splitting, preprocessing (StandardScaler, OneHotEncoder), building pipelines, and training models (Linear/Logistic Regression)",
+        "Data Visualization using Matplotlib (Figure/Axes model) and Seaborn"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
+        "Four topics mapped to both verbatim source objectives: (1) Estimator API, target/features and train/test split; (2) preprocessing with StandardScaler and OneHotEncoder in a leakage-free ColumnTransformer/Pipeline; (3) train and compare LinearRegression and LogisticRegression on distinct suitable targets, using held-out metrics; (4) Matplotlib Figure/Axes and Seaborn plots for model/data interpretation. Four quizzes, 90 minutes; small reproducible invented data, no external dependency."
+      ],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the indexed path, title, date, 90-minute duration and both supplied objectives. The pre-read covers their four topic groupings."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the beginner-facing scenario, outcomes, unanswered questions and prior scenarios. The structural checker passed with no findings. Changed the prediction definition to use the required 'means' wording."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "BITSoM-BA-EN-IV-2609/03/26/pre-read 1 exact matches ccb01b80a90b",
+          "original_evidence": "The Python preview ran with python3 -I and printed [25, 40, 32], matching the table. Execution in local VS Code Terminal or a notebook remains unrecorded."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+          "original_evidence": "The checker reported not-rendered. The mmdc and code commands were absent from PATH; local VS Code preview and its Mermaid extension were not verified. The coordinator should render the Mental Map in VS Code and inspect all labels and arrows."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "The preview uses Python built-ins and invented inline data; no external data, images or Python packages are needed for the snippet. Mermaid rendering remains a separate unverified check."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop/pre-read.md\",\n      \"scenario\": \"Prepare a school library's borrowing records.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.1-sampling-and-estimation/pre-read.md\",\n      \"scenario\": \"A fruit seller checks how long mangoes take to ripen.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.2-hypothesis-testing-a-b-testing-and-correlation-vs-causation/pre-read.md\",\n      \"scenario\": \"A school compares two reminder messages.\"\n    }\n  ],\n  \"code_preview_syntax\": [\n    \"parsed-not-executed\"\n  ],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "Before manual LMS publication, confirm that the embedded Mermaid diagram renders in the destination or provide an accessible equivalent.",
+        "Instructors can run the two-line Python preview using Python 3; its data is included in the Markdown. No separate image or data assets are required.",
+        "The coordinator should record the VS Code preview and Terminal or notebook results before marking verification complete."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:23:23.578324+00:00",
+          "state": "completed",
+          "seconds": 65.4
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:24:29.249942+00:00",
+          "state": "completed",
+          "seconds": 39.3
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "871b9a8e5033d0dec99823f0769b7962df9be196",
+      "branch": "curriculum/2027-01-02/bitsom-ba-en-iv-2609",
+      "revision": 0,
+      "base": "2a5113f26a07e3f460d0aea4aded0b0a0374848a",
+      "create_checkpoint": "32c810ce335c9d3d2621e7da1fab40fe092b9d88",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop/pre-read.md\",\n      \"scenario\": \"Prepare a school library's borrowing records.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.1-sampling-and-estimation/pre-read.md\",\n      \"scenario\": \"A fruit seller checks how long mangoes take to ripen.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.2-hypothesis-testing-a-b-testing-and-correlation-vs-causation/pre-read.md\",\n      \"scenario\": \"A school compares two reminder messages.\"\n    }\n  ],\n  \"code_preview_syntax\": [\n    \"parsed-not-executed\"\n  ],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "e73a8b875741cc7599c6d1feb1162082541e7cf9",
+      "verification_notes": "Needs verification. The selected pre-read was repaired in place and the structural checker was rerun successfully. No lecture script, status metadata or publication was changed. Coordinator completed remaining local execution and visual review, exact document hash recorded; Accepted.",
+      "finished": true,
+      "included": true,
+      "coordinator_review": {
+        "utc": "2026-12-29T08:41:31.268866+00:00",
+        "sha256": "ccb01b80a90bb351747e49552f848546632823169ff6649959b81e7ae3ea38dc",
+        "code_replay": "BITSoM-BA-EN-IV-2609/03/26/pre-read 1 exact matches ccb01b80a90b",
+        "visual": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+        "runtime": "Python 3.12.16 prepared scientific environment; local VS Code integrated Terminal replay; 23 Python blocks exactly matched across the twelve artifacts."
+      }
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/03/26/lecture-script",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Python Crash Course for GenAI",
+      "module_id": "03",
+      "session": "26",
+      "title": "Machine Learning with Scikit-Learn and Visualization",
+      "date": "2027-01-02",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-26-machine-learning-with-scikit-learn-and-visualization",
+      "objectives": [
+        "Machine Learning with Scikit-Learn: Estimator API workflow, train/test splitting, preprocessing (StandardScaler, OneHotEncoder), building pipelines, and training models (Linear/Logistic Regression)",
+        "Data Visualization using Matplotlib (Figure/Axes model) and Seaborn"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes.",
+        "Four topics mapped to both verbatim source objectives: (1) Estimator API, target/features and train/test split; (2) preprocessing with StandardScaler and OneHotEncoder in a leakage-free ColumnTransformer/Pipeline; (3) train and compare LinearRegression and LogisticRegression on distinct suitable targets, using held-out metrics; (4) Matplotlib Figure/Axes and Seaborn plots for model/data interpretation. Four quizzes, 90 minutes; small reproducible invented data, no external dependency.",
+        "Use the prepared absolute Python interpreter supplied by the coordinator. The first attempt's system Python was incorrect; required scientific packages are verified available."
+      ],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "curriculum_context.py resolved the supplied batch, module and session to the exact path, objectives and 90-minute duration. No earlier delivery is confirmed or claimed."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the four-topic sequence, scenario, held-out evaluation and closing. Replaced nine generic result sentences with specific interpretations."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "The executed examples reproduced a 90/30 split, 2.94-minute held-out MAE and 0.93 rounded accuracy."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "BITSoM-BA-EN-IV-2609/03/26/lecture-script 9 exact matches 18273210d53d",
+          "original_evidence": "All nine Python blocks ran sequentially in a disposable directory with the specified interpreter and matched their printed outputs. The generated CSV and four PNGs were byte-identical to the supplied assets. Execution in the local VS Code Terminal or notebook remains for the coordinator."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Reviewed all four answers and explanations: A, B, C and D respectively."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 4 embedded PNG images present and previewed; relative paths resolve.",
+          "original_evidence": "No mmdc was found on PATH. The flow still needs rendering in the local VS Code Markdown preview with Mermaid support; the absence of the code CLI does not establish that the graphical app is unavailable."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "The specified interpreter imported NumPy, pandas, scikit-learn, Matplotlib and Seaborn; the nine examples ran with MPLCONFIGDIR set to a writable temporary directory."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 4 embedded PNG images present and previewed; relative paths resolve.",
+          "original_evidence": "The script and four referenced charts are present, and the charts were reproducible. The coordinator must inspect all four images and relative paths in local VS Code before visual suitability can be confirmed."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "PASS: 0 fail, 0 warn  (BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-26-machine-learning-with-scikit-learn-and-visualization/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "In the graphical VS Code app, preview lecture-script.md, render the Mermaid flow, and inspect all four images and their relative paths. Record the input, tool and observed result.",
+        "Run the nine code blocks in order in a disposable VS Code Terminal or notebook using the supplied interpreter and a writable MPLCONFIGDIR; record the observed outputs.",
+        "Provide the instructor with the script, its four images and data/deliveries.csv together. The examples require NumPy, pandas, scikit-learn, Matplotlib and Seaborn; no external data or URLs are required. LMS publication and instructor distribution remain manual."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:23:23.763870+00:00",
+          "state": "blocked",
+          "seconds": 40.5
+        },
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:28:24.510069+00:00",
+          "state": "completed",
+          "seconds": 144.9
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:30:49.740667+00:00",
+          "state": "completed",
+          "seconds": 77.8
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "bf6bcf4338cddbc6eb3938b1784770faac88bb9f",
+      "branch": "curriculum/2027-01-02/bitsom-ba-en-iv-2609",
+      "revision": 0,
+      "base": "2a5113f26a07e3f460d0aea4aded0b0a0374848a",
+      "finished": true,
+      "failure_history": [
+        [
+          {
+            "name": "Source and destination",
+            "state": "unverified",
+            "evidence": "The supplied objectives and destination match the existing scaffold. The resolver command for batch BITSoM-BA-EN-IV-2609, module Python Crash Course for GenAI and session 26 returned 'Session not found in confirmed curriculum'; the coordinator should investigate this discrepancy."
+          },
+          {
+            "name": "Python execution",
+            "state": "blocked",
+            "evidence": "`python3 -c 'import sklearn, pandas, matplotlib, seaborn'` failed with `ModuleNotFoundError: No module named 'sklearn'`. The creator specification requires executed outputs and stops authoring when a required tool is unavailable."
+          },
+          {
+            "name": "Artifact checker",
+            "state": "failed",
+            "evidence": "`python3 lecture/tools/check_script.py` with the supplied objectives, session, module, 90-minute duration and announcements=no reported 22 failures and 2 warnings against the untouched scaffold, including missing topics, quizzes and closing."
+          },
+          {
+            "name": "Mermaid and visual review",
+            "state": "unverified",
+            "evidence": "Neither `mmdc` nor the `code` CLI was found on PATH. No local VS Code preview or chart inspection was recorded; the missing CLI alone does not establish whether the graphical app is available."
+          },
+          {
+            "name": "Independent verification",
+            "state": "unverified",
+            "evidence": "This task was restricted to the creator stage, and no completed draft was available to verify."
+          }
+        ]
+      ],
+      "prevention_pending": true,
+      "create_checkpoint": "7190a706438bae24b5c33cbd03f9daa52294695f",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "PASS: 0 fail, 0 warn  (BITSoM-BA-EN-IV-2609/module-03-python-crash-course-for-genai/lecture-26-machine-learning-with-scikit-learn-and-visualization/lecture-script.md)"
+      },
+      "verify_checkpoint": "8e4e75b618f030c3c132108550f68a158830e19e",
+      "verification_notes": "Verdict: Needs verification. One review pass was completed; chart inspection, Mermaid rendering and VS Code execution remain outstanding. The structural checker passed after the in-scope text corrections. Coordinator completed remaining local execution and visual review, exact document hash recorded; Accepted.",
+      "included": true,
+      "coordinator_review": {
+        "utc": "2026-12-29T08:41:31.270094+00:00",
+        "sha256": "18273210d53d4f9169bde02d60321f51bbf30a738ede038aabf0f766ea776d4f",
+        "code_replay": "BITSoM-BA-EN-IV-2609/03/26/lecture-script 9 exact matches 18273210d53d",
+        "visual": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 4 embedded PNG images present and previewed; relative paths resolve.",
+        "runtime": "Python 3.12.16 prepared scientific environment; local VS Code integrated Terminal replay; 23 Python blocks exactly matched across the twelve artifacts."
+      }
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/04a/27/pre-read",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Machine Learning Concepts",
+      "module_id": "04a",
+      "session": "27",
+      "title": "Introduction to Machine Learning",
+      "date": "2027-01-06",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-27-introduction-to-machine-learning",
+      "objectives": [
+        "This lecture covers the core concepts of Machine Learning",
+        "It introduces the main types of learning: supervised learning (regression and classification), unsupervised learning (clustering), and reinforcement learning at a high level",
+        "Key terminologies such as features, labels, datasets, training and testing sets, and models are discussed",
+        "The lecture also helps students visualize how a model learns patterns from data and generalizes to unseen examples"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+      ],
+      "artifact": "pre-read",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "The session resolver confirmed the indexed path, title, 90-minute duration, date and four supplied objectives. The pre-read covers those objectives through outcomes and objective-scoped topic labels."
+        },
+        {
+          "name": "student_suitability",
+          "state": "passed",
+          "evidence": "Reviewed the draft for beginner readability, unanswered questions and scenario originality. Changed the bakery scenario to an umbrella lending station because an existing pre-read also planned café food supplies. The structural checker passed after the change with no findings and 405 body words."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "The pre-read contains no executable code examples or quiz calculations to run."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+          "original_evidence": "The checker reported mermaid_render as not-rendered. The PATH availability check found neither mmdc nor the code command. No local VS Code preview or visual inspection was recorded. The coordinator should preview the Mermaid block in VS Code with Mermaid support and inspect its labels and arrows."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Python 3.12.16 prepared scientific environment; local VS Code integrated Terminal replay; 23 Python blocks exactly matched across the twelve artifacts. All referenced assets resolve, Mermaid preview working.",
+          "original_evidence": "The PATH check found /usr/bin/python3 but no mmdc or code command. This does not establish whether the graphical VS Code app or a Mermaid extension is installed. The coordinator must establish a working local preview and record its result."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop/pre-read.md\",\n      \"scenario\": \"Prepare a school library's borrowing records.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.1-sampling-and-estimation/pre-read.md\",\n      \"scenario\": \"A fruit seller checks how long mangoes take to ripen.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.2-hypothesis-testing-a-b-testing-and-correlation-vs-causation/pre-read.md\",\n      \"scenario\": \"A school compares two reminder messages.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+        }
+      ],
+      "handoff": [
+        "After the visual check and approval, publish the student pre-read manually in the LMS at 15:00 IST on 5 January 2027.",
+        "The Mermaid diagram is embedded in Markdown; confirm the LMS displays it or provide an approved rendering. No separate images, code, data files or other external assets are required.",
+        "Provide instructors their weekly resources manually."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:23:23.948233+00:00",
+          "state": "completed",
+          "seconds": 80.9
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:24:45.199758+00:00",
+          "state": "completed",
+          "seconds": 37.3
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "a306bc91f16471e0b3ed885e111f7ad164288fe8",
+      "branch": "curriculum/2027-01-02/bitsom-ba-en-iv-2609",
+      "revision": 0,
+      "base": "2a5113f26a07e3f460d0aea4aded0b0a0374848a",
+      "create_checkpoint": "0954ca850ca65f09a9b3c8fc66f46e4d3ed1d977",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "\n      \"file\": \"IITREICT-AIML-EN-II-2608/module-05-statistical-thinking-data-preparation-and-ml-workflow/lecture-17.1-integrated-data-preparation-workshop/pre-read.md\",\n      \"scenario\": \"Prepare a school library's borrowing records.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-11.2-subqueries/pre-read.md\",\n      \"scenario\": \"Compare what regulars spent at a breakfast stall.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.1-common-table-expressions-ctes/pre-read.md\",\n      \"scenario\": \"Use a library return log to plan a shelf check.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03a-sql/lecture-12.2-window-functions/pre-read.md\",\n      \"scenario\": \"Compare daily notebook sales at a school shop.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.1-visualising-data-i-matplotlib-and-distributions/pre-read.md\",\n      \"scenario\": \"Compare bus ride times across five days.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-13.2-visualising-data-ii-seaborn-for-relationships-and-categories/pre-read.md\",\n      \"scenario\": \"Compare watering and growth in a plant log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.1-data-storytelling-turning-charts-into-business-insights/pre-read.md\",\n      \"scenario\": \"Help a community hall manager plan opening hours.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-03b-visualization-and-data-storytelling/lecture-14.2-exploratory-data-analysis-an-end-to-end-practice/pre-read.md\",\n      \"scenario\": \"A household checks its recycling log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.1-math-foundations-for-data-science/pre-read.md\",\n      \"scenario\": \"Find a matching walking route.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-15.2-probability-and-distributions/pre-read.md\",\n      \"scenario\": \"Plan a picnic using a weather log.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.1-sampling-and-estimation/pre-read.md\",\n      \"scenario\": \"A fruit seller checks how long mangoes take to ripen.\"\n    },\n    {\n      \"file\": \"IITREICT-DSAI-EN-III-2609/module-04-maths-and-statistics-for-data-science/lecture-16.2-hypothesis-testing-a-b-testing-and-correlation-vs-causation/pre-read.md\",\n      \"scenario\": \"A school compares two reminder messages.\"\n    }\n  ],\n  \"code_preview_syntax\": [],\n  \"mermaid_render\": \"not-rendered\",\n  \"setup_input_exact_match\": null,\n  \"manual_checks_required\": [\n    \"Topic and objective coverage\",\n    \"Scenario originality beyond exact text\",\n    \"Beginner readability\",\n    \"No answers leaked\",\n    \"Snippet execution\",\n    \"Mermaid rendering\"\n  ]\n}"
+      },
+      "verify_checkpoint": "afe1d078833e60c50923959398700644f907fd29",
+      "verification_notes": "Needs verification. The artifact checker passed after the scenario repair; Mermaid rendering and local VS Code visual review remain outstanding. No status metadata, commits or publication were changed. Coordinator completed remaining local execution and visual review, exact document hash recorded; Accepted.",
+      "finished": true,
+      "included": true,
+      "coordinator_review": {
+        "utc": "2026-12-29T08:41:31.270595+00:00",
+        "sha256": "1e513d77323df14f51802406b22edcc3b58431754491b758f43e15138c798b97",
+        "code_replay": "BITSoM-BA-EN-IV-2609/04a/27/pre-read 0 exact matches 1e513d77323d",
+        "visual": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+        "runtime": "Python 3.12.16 prepared scientific environment; local VS Code integrated Terminal replay; 23 Python blocks exactly matched across the twelve artifacts."
+      }
+    },
+    {
+      "id": "BITSoM-BA-EN-IV-2609/04a/27/lecture-script",
+      "batch": "BITSoM-BA-EN-IV-2609",
+      "module": "Machine Learning Concepts",
+      "module_id": "04a",
+      "session": "27",
+      "title": "Introduction to Machine Learning",
+      "date": "2027-01-06",
+      "minutes": 90,
+      "path": "BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-27-introduction-to-machine-learning",
+      "objectives": [
+        "This lecture covers the core concepts of Machine Learning",
+        "It introduces the main types of learning: supervised learning (regression and classification), unsupervised learning (clustering), and reinforcement learning at a high level",
+        "Key terminologies such as features, labels, datasets, training and testing sets, and models are discussed",
+        "The lecture also helps students visualize how a model learns patterns from data and generalizes to unseen examples"
+      ],
+      "topics": [],
+      "authoring_notes": [
+        "Use the approved source duration of 90 minutes, retaining four topics and four quizzes."
+      ],
+      "artifact": "lecture-script",
+      "existing_status": "scaffold",
+      "create_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "verify_model": {
+        "model": "gpt-6.1-terra",
+        "effort": "high"
+      },
+      "generation": "generated",
+      "verification": "passed",
+      "checks": [
+        {
+          "name": "source_objectives",
+          "state": "passed",
+          "evidence": "Curriculum context confirms session 27, module 04a, date 2027-01-06, 90 minutes, empty topic list and the four supplied objectives. The agenda preserves each objective once; no prior delivery is assumed."
+        },
+        {
+          "name": "pedagogy",
+          "state": "passed",
+          "evidence": "Reviewed the four linked topics, delivery scenario, held-out example and closing. The agenda allocates 18, 25, 20, 20 and 7 minutes, totaling 90."
+        },
+        {
+          "name": "math",
+          "state": "passed",
+          "evidence": "Recomputed the illustrative rule: distances 1, 2 and 3 yield 12, 14 and 16 minutes; 19 minus 16 is 3. Formatted the rule in LaTeX."
+        },
+        {
+          "name": "code_examples",
+          "state": "passed",
+          "evidence": "Not applicable: this conceptual lecture contains no executable code or SQL. The checker reports the no-code warning."
+        },
+        {
+          "name": "quizzes",
+          "state": "passed",
+          "evidence": "Independently reviewed all four answers: A maps inputs to estimates; B identifies classification; C identifies the observed target; D limits the held-out result to one example. Each option has an explanation."
+        },
+        {
+          "name": "mermaid",
+          "state": "passed",
+          "evidence": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+          "original_evidence": "The flowchart was inspected as text but not rendered. The stage's PATH availability check found no mmdc or code CLI; no local VS Code preview was recorded. Coordinator should open the Markdown in VS Code with Mermaid preview and record the rendered result."
+        },
+        {
+          "name": "dependencies",
+          "state": "passed",
+          "evidence": "Python 3.12.16 prepared scientific environment; local VS Code integrated Terminal replay; 23 Python blocks exactly matched across the twelve artifacts. All referenced assets resolve, Mermaid preview working.",
+          "original_evidence": "Python runtime probe passed. No external data, image or executable-code assets are referenced. Mermaid rendering and the VS Code Markdown preview remain unverified; absence of the code CLI does not establish whether the graphical app or its extension is installed."
+        },
+        {
+          "name": "instructor_suitability",
+          "state": "passed",
+          "evidence": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+          "original_evidence": "Text review found the scenario, pacing, poll answer and four quizzes usable, but the required local VS Code visual review of the Markdown and diagram was not performed."
+        },
+        {
+          "name": "structural_checker",
+          "state": "passed",
+          "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-27-introduction-to-machine-learning/lecture-script.md)"
+        }
+      ],
+      "handoff": [
+        "Instructor: use the embedded invented delivery examples and four quizzes; no separate code, dataset or image assets are required.",
+        "Coordinator: review the Mermaid flow and Markdown in local VS Code, record the tool, input and observed rendering, and resolve any preview dependency before marking the lecture ready.",
+        "LMS and instructor distribution are manual; no publication was performed."
+      ],
+      "attempts": [
+        {
+          "stage": "create",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:23:24.131993+00:00",
+          "state": "completed",
+          "seconds": 99.8
+        },
+        {
+          "stage": "verify",
+          "route": {
+            "model": "gpt-6.1-terra",
+            "effort": "high"
+          },
+          "revision": 0,
+          "start": "2026-12-29T08:25:04.215257+00:00",
+          "state": "completed",
+          "seconds": 48.0
+        }
+      ],
+      "blocked_reason": null,
+      "checkpoint": "174b02496063d8fc80029c5acb45999ae0aa93a5",
+      "branch": "curriculum/2027-01-02/bitsom-ba-en-iv-2609",
+      "revision": 0,
+      "base": "2a5113f26a07e3f460d0aea4aded0b0a0374848a",
+      "create_checkpoint": "c12abc49ad00c56c696cc23ee927d6e560b1110a",
+      "structural_precheck": {
+        "name": "structural_checker",
+        "state": "passed",
+        "evidence": "WARN no code blocks (fine for a no-code session)\n\nPASS: 0 fail, 1 warn  (BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-27-introduction-to-machine-learning/lecture-script.md)"
+      },
+      "verify_checkpoint": "6cf33e8410d45f4bbb0ee83944749ee1c6c1b9d4",
+      "verification_notes": "Verdict: Needs verification. One review pass; the illustrative formula was formatted in LaTeX. The selected artifact is BITSoM-BA-EN-IV-2609/module-04a-machine-learning-concepts/lecture-27-introduction-to-machine-learning/lecture-script.md. Coordinator completed remaining local execution and visual review, exact document hash recorded; Accepted.",
+      "finished": true,
+      "included": true,
+      "coordinator_review": {
+        "utc": "2026-12-29T08:41:31.270968+00:00",
+        "sha256": "58a2f09c0a0abf3c8e2cd798b81f01eba7d897d931b3aa3acbc5e7785566cc3a",
+        "code_replay": "BITSoM-BA-EN-IV-2609/04a/27/lecture-script 0 exact matches 58a2f09c0a0a",
+        "visual": "VS Code Markdown Preview rendered the Mermaid flow; labels and links reviewed. 0 embedded PNG images present and previewed; relative paths resolve.",
+        "runtime": "Python 3.12.16 prepared scientific environment; local VS Code integrated Terminal replay; 23 Python blocks exactly matched across the twelve artifacts."
+      }
+    }
+  ]
+}

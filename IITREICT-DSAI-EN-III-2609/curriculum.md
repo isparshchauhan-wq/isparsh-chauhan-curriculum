@@ -570,7 +570,7 @@ Hypothesis Testing; A/B Testing; Correlation vs Causation
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 3
 - Scheduled date: 2027-01-04; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 
@@ -587,7 +587,7 @@ ML Workflow; Problem Framing; Success Metrics; Data Splits
 
 - Source: `IITREICT-DSAI-EN-III-2609 - Batch 3 - Institute Version - DSAI V2 syllabus.pdf`, page(s) 3
 - Scheduled date: 2027-01-06; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 

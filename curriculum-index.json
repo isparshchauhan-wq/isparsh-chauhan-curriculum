@@ -2991,7 +2991,7 @@
               "source_session": "17.1",
               "title": "The ML Workflow and Problem Framing",
               "path": "IITREICT-DSAI-EN-III-2609/module-05-machine-learning/lecture-17.1-the-ml-workflow-and-problem-framing",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "The ML Workflow and Problem Framing",
               "learning_objectives": [
                 "Convert a business question into an ML problem with a defined target",
@@ -3014,15 +3014,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "17.2",
               "title": "Linear Regression",
               "path": "IITREICT-DSAI-EN-III-2609/module-05-machine-learning/lecture-17.2-linear-regression",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Linear Regression",
               "learning_objectives": [
                 "Explain how a line models the relationship between features and a target",
@@ -3044,8 +3044,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {

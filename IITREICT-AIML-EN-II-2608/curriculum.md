@@ -647,7 +647,7 @@ Data Preparation Workshop; Applied Practice; Model-Ready Data
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 3
 - Scheduled date: 2027-01-02; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 
@@ -664,7 +664,7 @@ Linear Regression; Slope; Intercept; Prediction
 
 - Source: `IITREICT-AIML-EN-II-2608 - Batch 2 - Institute Version - EICT_AIML_6-month_V3_-_Session_wise_detailed_syllabus(1).pdf`, page(s) 3
 - Scheduled date: 2027-01-03; duration: 120 minutes
-- Delivery: unknown; material: scaffold
+- Delivery: unknown; material: ready
 
 **Source learning objectives**
 

@@ -1176,7 +1176,7 @@
               "source_session": "17.2",
               "title": "Simple Linear Regression",
               "path": "IITREICT-AIML-EN-II-2608/module-06-core-supervised-learning-regression-and-classification/lecture-17.2-simple-linear-regression",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Simple Linear Regression",
               "learning_objectives": [
                 "Explain how a line models the relationship between one feature and a target",
@@ -1199,15 +1199,15 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
               "source_session": "18.1",
               "title": "Multiple Linear Regression",
               "path": "IITREICT-AIML-EN-II-2608/module-06-core-supervised-learning-regression-and-classification/lecture-18.1-multiple-linear-regression",
-              "status": "scaffold",
+              "status": "ready",
               "source_title": "Multiple Linear Regression",
               "learning_objectives": [
                 "Extend regression to many features and interpret coefficients",
@@ -1229,8 +1229,8 @@
                 ]
               },
               "delivery_status": "unknown",
-              "pre_read_status": "scaffold",
-              "lecture_script_status": "scaffold",
+              "pre_read_status": "ready",
+              "lecture_script_status": "ready",
               "authoring_notes": []
             },
             {
